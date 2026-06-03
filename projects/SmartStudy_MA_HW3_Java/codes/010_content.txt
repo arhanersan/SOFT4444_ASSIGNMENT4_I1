@@ -1,0 +1,13 @@
+QUESTION: Aşağıdakilerden hangisi, bir metot tanımlarken, metot çağrıldığında bir değer döndürmesini *garanti eden* doğru bir yoldur?
+A) public static void myMethod(int a, int b) { // Metot içinde bir işlem yapılabilir ancak bir değer döndürmesi beklenmez }
+B) public void myMethod(int a, int b) { a + b; // İşlem yapılır ama sonuç döndürülmez }
+C) public int myMethod(int a, int b) { return a + b; // Metot, belirtilen türde bir değer döndürür }
+D) public static int myMethod(int a, int b) { a + b; // İşlem yapılır ama sonuç döndürülmez }
+ANSWER: C
+
+QUESTION: Bir metot, kendisine gönderilen parametreleri kullanarak bir işlem yaptıktan sonra sonucu çağıran yere geri göndermek istiyorsa, hangi anahtar kelimeyi kullanmalıdır?
+A) void
+B) static
+C) return
+D) public
+ANSWER: C

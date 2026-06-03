@@ -1,0 +1,13 @@
+QUESTION: Java'da bir koşul doğru olduğunda belirli bir kod bloğunu çalıştırmak için hangi yapı kullanılır?
+A) for döngüsü
+B) while döngüsü
+C) if ifadesi
+D) switch ifadesi
+ANSWER: C
+
+QUESTION: Aşağıdakilerden hangisi `switch` ifadesi için Java'da geçerli bir kullanım değildir?
+A) `switch` ifadesi `long` veri tipini desteklemez.
+B) `switch` ifadesi, birden fazla olası durumu kontrol etmek için kullanılır.
+C) `switch` ifadesinde `break` anahtar kelimesi, bir `case` bloğundan sonra diğer `case`'lerin de çalışmasını engeller.
+D) `switch` ifadesinde `default` anahtar kelimesi, hiçbir `case` eşleşmediğinde çalışacak kod bloğunu belirtir.
+ANSWER: A

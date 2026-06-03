@@ -1,0 +1,16 @@
+QUESTION: Java'da tek boyutlu bir diziyi tanımlamanın doğru yolu aşağıdakilerden hangisidir?
+A) int array[];
+B) int [] array;
+C) int array[10];
+D) A ve B seçenekleri doğrudur.
+ANSWER: D
+
+QUESTION: Aşağıdaki Java kod parçacığında, `matrix` adlı çok boyutlu dizinin kaç satırı ve kaç sütunu vardır?
+```java
+int[][] matrix = new int[3][4];
+```
+A) 3 satır, 4 sütun
+B) 4 satır, 3 sütun
+C) 3 satır, 3 sütun
+D) 4 satır, 4 sütun
+ANSWER: A

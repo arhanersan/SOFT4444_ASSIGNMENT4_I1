@@ -1,0 +1,13 @@
+QUESTION: Aşağıdakilerden hangisi Java'da ilkel (primitive) veri tiplerinden biri DEĞİLDİR?
+A) int
+B) String
+C) boolean
+D) char
+ANSWER: B
+
+QUESTION: Bir tamsayıyı (integer) saklamak için Java'da hangi veri tipi kullanılmalıdır?
+A) double
+B) float
+C) int
+D) boolean
+ANSWER: C

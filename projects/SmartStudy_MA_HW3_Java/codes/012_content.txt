@@ -1,0 +1,13 @@
+QUESTION: Bir sınıftan türetilen ve bellekte yer kaplayan, özelliklere (nitelikler) ve davranışlara (metotlar) sahip olan varlığa ne ad verilir?
+A) Sınıf
+B) Metot
+C) Nesne
+D) Soyutlama
+ANSWER: C
+
+QUESTION: Bir nesnenin iç veri ve metotlarını dış dünyadan gizleyerek sadece belirli bir arayüz üzerinden erişim sağlama prensibi aşağıdakilerden hangisidir?
+A) Miras Alma
+B) Polimorfizm
+C) Sınıf
+D) Kapsülleme
+ANSWER: D

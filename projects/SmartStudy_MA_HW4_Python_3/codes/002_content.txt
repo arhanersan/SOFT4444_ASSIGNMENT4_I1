@@ -1,0 +1,13 @@
+QUESTION: Python listelerine yeni bir öğe eklemek için hangi metot kullanılır?
+A) insert
+B) append
+C) add
+D) extend
+ANSWER: B
+
+QUESTION: Bir liste nesnesine 'append' metodu ile bir öğe eklendiğinde, bu öğe listenin neresine eklenir?
+A) Listenin başına
+B) Listenin ortasına rastgele bir konuma
+C) Listenin sonuna
+D) Listenin belirli bir indeksine
+ANSWER: C

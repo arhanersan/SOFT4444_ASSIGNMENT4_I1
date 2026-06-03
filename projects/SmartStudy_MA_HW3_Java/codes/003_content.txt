@@ -1,0 +1,5 @@
+TERM: if-else İfadesi
+DEFINITION: Belirli bir koşulun doğru olup olmadığını kontrol eder. Koşul doğruysa bir blok kod çalıştırılır, yanlışsa başka bir blok kod (isteğe bağlı olarak else ile) çalıştırılır. Bu, programın farklı durumlara göre farklı yollar izlemesini sağlar.
+
+TERM: switch-case İfadesi
+DEFINITION: Bir değişkenin değerine göre birden fazla olası kod bloğundan birini seçmek için kullanılır. Belirli bir değere karşılık gelen case'i bulur ve o bloğu çalıştırır. Eşleşen bir case bulunamazsa varsayılan (default) blok çalıştırılır (varsa). Genellikle sabit değerlerle yapılan çoklu seçimler için if-else'e alternatif olarak kullanılır.

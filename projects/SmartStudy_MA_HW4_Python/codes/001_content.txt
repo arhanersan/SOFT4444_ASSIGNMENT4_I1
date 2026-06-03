@@ -1,0 +1,5 @@
+TERM: append metodu
+DEFINITION: Bir listenin sonuna tek bir öğe eklemek için kullanılır.
+
+TERM: append metodu kullanımı
+DEFINITION: Liste_adi.append(eklenecek_ogre) şeklinde kullanılır. Örneğin, `sayilar = [1, 2]; sayilar.append(3)` komutu `sayilar` listesini `[1, 2, 3]` yapar.

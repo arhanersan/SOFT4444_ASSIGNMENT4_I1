@@ -1,0 +1,2 @@
+project_name: SmartStudy_MA_HW4_Python_3
+customer_wish: Generate study material for a Python list methods course for beginners. Topics: append, extend, insert, remove, pop. For each topic generate 2 flash cards and 2 multiple choice questions. Save flash cards to flashcards.txt and quiz questions to quiz.txt. No code, only plain text educational content.

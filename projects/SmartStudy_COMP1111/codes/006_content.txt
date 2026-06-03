@@ -1,0 +1,20 @@
+QUESTION: Aşağıdaki Java kodu parçacığı ne çıktısını verir?
+```java
+int i = 0;
+while (i < 3) {
+    System.out.print(i + " ");
+    i++;
+}
+```
+A) 0 1 2 3 
+B) 1 2 3 
+C) 0 1 2 
+D) Sonsuz döngü
+ANSWER: C
+
+QUESTION: Bir koşulun en az bir kez çalıştırılması garantisi olan ve ardından koşul doğru olduğu sürece devam eden Java döngüsü hangisidir?
+A) for döngüsü
+B) while döngüsü
+C) do-while döngüsü
+D) foreach döngüsü
+ANSWER: C

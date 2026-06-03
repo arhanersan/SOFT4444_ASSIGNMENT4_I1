@@ -1,0 +1,13 @@
+QUESTION: Python'da bir listenin 'pop()' metodu çağrıldığında ne olur?
+A) Listenin başındaki ilk elemanı siler ve o elemanı döndürür.
+B) Listenin sonundaki son elemanı siler ve o elemanı döndürür.
+C) Belirtilen indeksteki elemanı siler ve o elemanı döndürür.
+D) Listeyi boşaltır ve None döndürür.
+ANSWER: B
+
+QUESTION: 'my_list = [10, 20, 30, 40]' listesi üzerinde my_list.pop(1) komutu çalıştırıldığında listenin ve dönen değerin durumu ne olur?
+A) Liste: [10, 30, 40], Dönen Değer: 20
+B) Liste: [10, 20, 40], Dönen Değer: 30
+C) Liste: [10, 20, 30], Dönen Değer: 40
+D) Liste: [20, 30, 40], Dönen Değer: 10
+ANSWER: A

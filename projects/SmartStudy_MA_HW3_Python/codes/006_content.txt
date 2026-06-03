@@ -1,0 +1,19 @@
+QUESTION: Python'da bir listeye belirli bir indekse eleman eklemek için hangi metot kullanılır?
+A) append()
+B) extend()
+C) insert()
+D) add()
+ANSWER: C
+
+QUESTION: Aşağıdaki kod bloğu çalıştırıldığında 'meyveler' listesi ne olur?
+
+meyveler = ['elma', 'muz', 'kiraz']
+meyveler.insert(1, 'portakal')
+
+A) ['elma', 'muz', 'kiraz', 'portakal']
+B) ['portakal', 'elma', 'muz', 'kiraz']
+C) ['elma', 'portakal', 'muz', 'kiraz']
+D) ['elma', 'muz', 'portakal', 'kiraz']
+ANSWER: C
+
+Açıklama: 'meyveler.insert(1, 'portakal')' komutu, 'portakal' kelimesini listenin 1. indeksine ekler. Orijinal listede 'elma' 0. indekste, 'muz' 1. indekste ve 'kiraz' 2. indekstedir. Belirtilen indekse yeni bir eleman eklendiğinde, o indeksten itibaren mevcut tüm elemanlar birer indeks sağa kaydırılır. Bu nedenle, 'portakal' 1. indekse eklendiğinde, orijinal olarak 1. indekste bulunan 'muz' ve sonraki elemanlar (bu durumda 'kiraz') birer indeks kaydırılarak sırasıyla 2. ve 3. indekslere yerleşir. Sonuç olarak liste ['elma', 'portakal', 'muz', 'kiraz'] olur.

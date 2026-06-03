@@ -1,0 +1,5 @@
+TERM: Metot (Method)
+DEFINITION: Bir metot, belirli bir görevi yerine getirmek için tasarlanmış, yeniden kullanılabilir bir kod bloğudur. Java'da sınıfların içinde tanımlanırlar ve bir nesne üzerinden veya doğrudan (static ise) çağrılabilirler.
+
+TERM: Metot Tanımlama ve Çağırma
+DEFINITION: Metotlar, erişim belirleyici (public, private vb.), geri dönüş tipi (void, int, String vb.), metot adı ve parantez içinde parametre listesi kullanılarak tanımlanır. Örneğin: `public int topla(int a, int b) { return a + b; }`. Metotlar, adları ve parantezleri kullanılarak çağrılır: `topla(5, 3);`.

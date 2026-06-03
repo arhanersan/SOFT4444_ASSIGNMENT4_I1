@@ -1,0 +1,13 @@
+QUESTION: Python'da bir listenin son elemanını silip döndürmek için hangi metot kullanılır?
+A) append()
+B) remove()
+C) pop()
+D) insert()
+ANSWER: C
+
+QUESTION: `my_list = [10, 20, 30, 40, 50]` listesi üzerinde `my_list.pop(2)` işlemi yapıldığında listenin son hali ve dönen değer ne olur?
+A) Liste: `[10, 20, 40, 50]`, Dönen Değer: `30`
+B) Liste: `[10, 20, 30, 40]`, Dönen Değer: `50`
+C) Liste: `[10, 20, 30, 50]`, Dönen Değer: `40`
+D) Liste: `[10, 20, 40, 50]`, Dönen Değer: `20`
+ANSWER: A

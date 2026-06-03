@@ -1,0 +1,12 @@
+TERM: insert metodu
+DEFINITION: Python listelerinde belirli bir indekse eleman eklemek için kullanılan bir metottur. Mevcut elemanları sağa kaydırır.
+
+TERM: insert metodu söz dizimi ve parametreleri
+DEFINITION: `liste.insert(indeks, eleman)`
+- `indeks`: Elemanın ekleneceği pozisyonun numarasıdır.
+- `eleman`: Listeye eklenmek istenen değerdir.
+
+Örnek Kullanım:
+`my_list = [1, 2, 4]`
+`my_list.insert(2, 3)`
+`print(my_list)`  # Çıktı: [1, 2, 3, 4]

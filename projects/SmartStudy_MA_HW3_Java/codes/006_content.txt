@@ -1,0 +1,13 @@
+QUESTION: Aşağıdaki Java döngülerinden hangisi, döngü bloğunun en az bir kez çalışacağını garanti eder?
+A) for
+B) while
+C) do-while
+D) break
+ANSWER: C
+
+QUESTION: Bir 'for' döngüsünün temel yapısı göz önüne alındığında, aşağıdaki ifadelerden hangisi döngünün çalışma prensibini en doğru şekilde açıklar?
+A) Döngü, belirli bir koşul doğru olduğu sürece çalışır ve her iterasyonda bir sayaç değeri artar.
+B) Döngü, belirli bir koşul doğru olduğu sürece çalışır ve koşul ilk başta yanlışsa hiç çalışmayabilir.
+C) Döngü, başlatma, koşul kontrolü ve güncelleme ifadelerini içerir; koşul doğru olduğu sürece çalışır.
+D) Döngü, koşul kontrol edilmeden önce bir kez çalışır ve ardından koşul doğru olduğu sürece devam eder.
+ANSWER: C

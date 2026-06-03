@@ -1,0 +1,9 @@
+TERM: pop() Metodu - Genel Tanım
+DEFINITION: Python listelerindeki 'pop()' metodu, belirtilen indeksteki öğeyi listeden kaldırır ve bu kaldırılan öğeyi döndürür. Eğer indeks belirtilmezse, varsayılan olarak listenin son öğesini kaldırır ve döndürür.
+
+TERM: pop() Metodu - Kullanım ve Örnekler
+DEFINITION: pop() metodu, bir öğeyi hem kaldırmak hem de kullanmak istediğinizde kullanışlıdır. Örneğin: 
+`my_list = [10, 20, 30]
+removed_item = my_list.pop(1) # removed_item = 20, my_list = [10, 30]
+last_item = my_list.pop() # last_item = 30, my_list = [10]`
+Bu metot, listeden çıkarılan öğeyi döndürdüğü için, bu öğe üzerinde başka işlemler yapmanıza olanak tanır.

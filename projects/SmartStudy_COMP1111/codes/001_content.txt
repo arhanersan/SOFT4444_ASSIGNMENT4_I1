@@ -1,0 +1,5 @@
+TERM: Değişken
+DEFINITION: Bir programın çalışması sırasında değer saklamak için kullanılan, isimlendirilmiş bellek alanıdır. Değişkenler, farklı veri tiplerindeki değerleri tutabilir.
+
+TERM: Veri Tipi
+DEFINITION: Bir değişkenin alabileceği değerlerin türünü ve bu değerler üzerinde yapılabilecek işlemleri belirleyen bir kural kümesidir. Java'da temel veri tipleri (int, float, boolean, char vb.) ve referans veri tipleri (String, diziler, nesneler vb.) bulunur.

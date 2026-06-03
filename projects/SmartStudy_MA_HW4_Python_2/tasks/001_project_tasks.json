@@ -1,0 +1,495 @@
+[
+    {
+        "id": "001",
+        "title": "Append Metodu Bilgi Kartlar\u0131",
+        "description": "Python'daki 'append' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131dan gelen g\u00f6rev, do\u011frudan i\u00e7erik olu\u015fturucuya g\u00f6nderilmelidir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'append' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: append metodu\nDEFINITION: Bir listenin sonuna tek bir \u00f6\u011fe eklemek i\u00e7in kullan\u0131lan Python listesi metodu.\n\nTERM: append metodu kullan\u0131m\u0131\nDEFINITION: `liste_adi.append(eleman)` \u015feklinde kullan\u0131l\u0131r. Burada `liste_adi` \u00fczerine \u00f6\u011fe eklenmek istenen listenin ad\u0131n\u0131, `eleman` ise listeye eklenmek istenen de\u011feri temsil eder.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu, istenen bilgi kartlar\u0131n\u0131 ba\u015far\u0131yla olu\u015fturdu ve \u015fimdi kalite kontrol a\u015famas\u0131na ge\u00e7mesi gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "T\u00fcm bilgi kartlar\u0131 do\u011fru, net ve istenen formatta olu\u015fturulmu\u015ftur. 'append' metodunun tan\u0131m\u0131 ve kullan\u0131m\u0131 a\u00e7\u0131k\u00e7a belirtilmi\u015ftir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol, olu\u015fturulan bilgi kartlar\u0131n\u0131n do\u011fru, net ve istenen formatta oldu\u011funu belirterek 'PASS' durumunu onaylam\u0131\u015ft\u0131r.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "002",
+        "title": "Append Metodu \u00c7oktan Se\u00e7meli Sorular",
+        "description": "Python'daki 'append' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131dan gelen g\u00f6rev, do\u011frudan i\u00e7erik olu\u015fturucuya g\u00f6nderilmelidir \u00e7\u00fcnk\u00fc planlama tamamlanm\u0131\u015f g\u00f6r\u00fcn\u00fcyor ve yeni bir planlama ad\u0131m\u0131 gerektirmiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'append' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru ba\u015far\u0131yla olu\u015fturuldu.",
+                "code": "QUESTION: Bir Python listesine eleman eklemek i\u00e7in kullan\u0131lan `append()` metodu hakk\u0131nda a\u015fa\u011f\u0131daki ifadelerden hangisi do\u011frudur?\nA) Listenin ba\u015f\u0131na eleman ekler.\nB) Listenin belirli bir indeksine eleman ekler.\nC) Listenin sonuna tek bir eleman ekler.\nD) Listeye birden fazla eleman ekler.\nANSWER: C\n\nQUESTION: A\u015fa\u011f\u0131daki Python kod par\u00e7ac\u0131\u011f\u0131nda `my_list.append(4)` sat\u0131r\u0131 \u00e7al\u0131\u015ft\u0131r\u0131ld\u0131ktan sonra `my_list`'in i\u00e7eri\u011fi ne olur?\n```python\nmy_list = [1, 2, 3]\n```\nA) `[1, 2, 3, 4]`\nB) `[4, 1, 2, 3]`\nC) `[1, 2, 3]`\nD) Hata verir.\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu g\u00f6revini tamamlad\u0131 ve \u015fimdi i\u00e7eri\u011fin do\u011frulu\u011funu ve kalitesini sa\u011flamak i\u00e7in kalite kontrol a\u015famas\u0131na ge\u00e7ilmelidir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "T\u00fcm sorular ve cevaplar do\u011frudur. 'append' metodunun i\u015flevini net bir \u015fekilde test etmektedirler.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol ajan\u0131, olu\u015fturulan i\u00e7eri\u011fin do\u011fru ve i\u015flevsel oldu\u011funu belirtmi\u015ftir (PASS durumu).",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "003",
+        "title": "Extend Metodu Bilgi Kartlar\u0131",
+        "description": "Python'daki 'extend' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131dan gelen ilk g\u00f6rev ve planlama ad\u0131m\u0131 atlanarak do\u011frudan i\u00e7erik \u00fcretimine ge\u00e7ilebilir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'extend' list metodu hakk\u0131nda 2 adet bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: extend metodu\nDEFINITION: Bir listenin sonuna ba\u015fka bir iterable (liste, demet, vb.) i\u00e7indeki t\u00fcm \u00f6\u011feleri eklemek i\u00e7in kullan\u0131lan Python list metodudur.\n\nTERM: extend metodu kullan\u0131m\u0131\nDEFINITION: `liste1.extend(liste2)` \u015feklinde kullan\u0131l\u0131r. Bu i\u015flem, `liste2`'nin \u00f6\u011felerini `liste1`'in sonuna ekler ve `liste1`'i do\u011frudan de\u011fi\u015ftirir.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik \u00fcreticisi bilgi kartlar\u0131n\u0131 olu\u015fturdu ve \u015fimdi kalite kontrol a\u015famas\u0131na ge\u00e7ilmesi gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131 do\u011frudur. 'extend' metodunun tan\u0131m\u0131 ve kullan\u0131m\u0131 a\u00e7\u0131k ve anla\u015f\u0131l\u0131r bir \u015fekilde a\u00e7\u0131klanm\u0131\u015ft\u0131r. Python'daki liste manip\u00fclasyonlar\u0131 i\u00e7in faydal\u0131 bir bilgidir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol a\u015famas\u0131 ba\u015far\u0131yla ge\u00e7ildi ve i\u00e7erik onayland\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "004",
+        "title": "Extend Metodu \u00c7oktan Se\u00e7meli Sorular",
+        "description": "Python'daki 'extend' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_planner",
+                "reason": "G\u00f6rev yeni ba\u015flat\u0131ld\u0131 ve ilk ad\u0131m olarak i\u00e7erik planlay\u0131c\u0131n\u0131n konuyu detayland\u0131rmas\u0131 gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_planner",
+                "content": "Konu: Python List 'extend()' Metodu\nZorluk Seviyesi: Orta\nFormat: 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli sorular\nSoru Say\u0131s\u0131: 2\n\nSoru 1:\nA\u015fa\u011f\u0131daki kod par\u00e7ac\u0131\u011f\u0131nda 'liste2'nin son de\u011feri ne olur?\n\n```python\nliste1 = [1, 2, 3]\nliste2 = [4, 5]\nliste1.extend(liste2)\n```\n\nSe\u00e7enekler:\n    A) [1, 2, 3, [4, 5]]\n    B) [1, 2, 3, 4, 5]\n    C) [4, 5, 1, 2, 3]\n    D) Hata verir\nDo\u011fru Cevap: B\n\nSoru 2:\n'extend()' metodu bir listeye ba\u015fka bir liste eklemek i\u00e7in kullan\u0131l\u0131rken, hangi i\u015flem benzer bir i\u015flevi yerine getirir ancak eklenen \u00f6\u011feleri tek tek ekler?\n\nSe\u00e7enekler:\n    A) append()\n    B) insert()\n    C) + operat\u00f6r\u00fc\n    D) remove()\nDo\u011fru Cevap: A",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131, i\u00e7erik olu\u015fturucuya devretti\u011fi i\u00e7in bir sonraki ad\u0131m kalite kontrol\u00fcd\u00fcr.",
+                "guard_triggered": true
+            },
+            {
+                "author": "content_generator",
+                "content": "Python list metodlar\u0131ndan 'extend()' fonksiyonunu test eden 2 adet \u00e7oktan se\u00e7meli soru ba\u015far\u0131yla olu\u015fturuldu.",
+                "code": "Soru 1:\nA\u015fa\u011f\u0131daki kod par\u00e7ac\u0131\u011f\u0131nda 'liste1' nesnesinin son hali ne olur?\n\n```python\nliste1 = [1, 2, 3]\nliste2 = [4, 5]\nliste1.extend(liste2)\n```\n\nSe\u00e7enekler:\n    A) [1, 2, 3, [4, 5]]\n    B) [1, 2, 3, 4, 5]\n    C) [4, 5, 1, 2, 3]\n    D) Hata verir\nDo\u011fru Cevap: B\n\nSoru 2:\nPython'da bir listeye birden fazla \u00f6\u011fe eklemek i\u00e7in kullan\u0131lan 'extend()' metodu yerine, tek bir \u00f6\u011feyi listeye eklemek i\u00e7in hangi metod kullan\u0131l\u0131r?\n\nSe\u00e7enekler:\n    A) append()\n    B) insert()\n    C) + operat\u00f6r\u00fc\n    D) remove()\nDo\u011fru Cevap: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu taraf\u0131ndan \u00fcretilen i\u00e7erik kalite kontrol a\u015famas\u0131na geldi.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "1. Soru 1'de, `liste1.extend(liste2)` i\u015flemi `liste1`'i de\u011fi\u015ftirdi\u011fi halde, soruda `liste2`'nin son de\u011feri soruluyor. Bu bir hata. Soru, `liste1`'in son halini sormal\u0131.\n2. Soru 2'nin metni ve se\u00e7enekleri do\u011fru ancak, `extend` metodunun tek bir \u00f6\u011fe yerine bir iterable (liste gibi) ekledi\u011fi, `append` metodunun ise tek bir \u00f6\u011fe ekledi\u011fi vurgulanmal\u0131yd\u0131. Mevcut haliyle soru anla\u015f\u0131l\u0131r olsa da, `extend`'in temel fark\u0131 tam olarak a\u00e7\u0131klanm\u0131yor.\n3. Soru 1'deki do\u011fru cevap (B) do\u011fru olsa da, sorunun yanl\u0131\u015f sorulmas\u0131 nedeniyle bu do\u011fru cevap yan\u0131lt\u0131c\u0131 olabilir.",
+                "status": "FAIL",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "Kalite kontrol a\u015famas\u0131nda tespit edilen hatalar\u0131n d\u00fczeltilmesi i\u00e7in i\u00e7eri\u011fin tekrar i\u00e7erik olu\u015fturucuya g\u00f6nderilmesi gerekmektedir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Kalite kontrol taraf\u0131ndan belirtilen geri bildirimler dikkate al\u0131narak sorular g\u00fcncellendi. Soru 1, `liste1`'in son halini soracak \u015fekilde d\u00fczeltildi ve Soru 2'de `extend` ile `append` aras\u0131ndaki fark daha net vurguland\u0131.",
+                "code": "Soru 1:\nA\u015fa\u011f\u0131daki kod par\u00e7ac\u0131\u011f\u0131nda `liste1` nesnesinin `extend` metodu uyguland\u0131ktan sonraki son hali ne olur?\n\n```python\nliste1 = [1, 2, 3]\nliste2 = [4, 5]\nliste1.extend(liste2)\n```\n\nSe\u00e7enekler:\n    A) [1, 2, 3, [4, 5]]\n    B) [1, 2, 3, 4, 5]\n    C) [4, 5, 1, 2, 3]\n    D) Hata verir\nDo\u011fru Cevap: B\n\nSoru 2:\nPython'da bir listeye ba\u015fka bir listenin t\u00fcm elemanlar\u0131n\u0131 tek tek eklemek i\u00e7in `extend()` metodu kullan\u0131l\u0131r. Peki, bir listeye sadece tek bir \u00f6\u011feyi eklemek i\u00e7in hangi metod kullan\u0131l\u0131r ve bu `extend()`'den nas\u0131l farkl\u0131la\u015f\u0131r?\n\nSe\u00e7enekler:\n    A) `append()`: Tek bir \u00f6\u011feyi listenin sonuna ekler. `extend()` ise bir iterable'\u0131n elemanlar\u0131n\u0131 ekler.\n    B) `insert()`: Belirli bir indekse \u00f6\u011fe ekler.\n    C) `+` operat\u00f6r\u00fc: \u0130ki listeyi birle\u015ftirerek yeni bir liste olu\u015fturur, orijinal listeleri de\u011fi\u015ftirmez.\n    D) `remove()`: Listeden belirtilen \u00f6\u011feyi kald\u0131r\u0131r.\nDo\u011fru Cevap: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu, kalite kontrol\u00fcnden gelen geri bildirimlere g\u00f6re i\u00e7eri\u011fi g\u00fcncelledi ve \u015fimdi tekrar kalite kontrol\u00fcne g\u00f6nderiliyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "1. Soru 1'deki kodda `liste1.extend(liste2)` i\u015flemi `liste1`'i de\u011fi\u015ftirdi\u011fi i\u00e7in, sorunun `liste1` nesnesinin son halini sormas\u0131 do\u011frudur ve bu \u015fekilde g\u00fcncellenmi\u015ftir. Se\u00e7enekler ve do\u011fru cevap (B) bu de\u011fi\u015fiklikle uyumludur.\n2. Soru 2'nin metni, `extend()` metodunun bir iterable'\u0131 tek tek ekledi\u011fini ve `append()` metodunun ise tek bir \u00f6\u011feyi ekledi\u011fini net bir \u015fekilde a\u00e7\u0131klayacak \u015fekilde g\u00fcncellenmi\u015ftir. Se\u00e7enek A, bu fark\u0131 do\u011fru bir \u015fekilde vurgulamaktad\u0131r.\n3. Genel olarak, sorular hem net hem de Python'daki `extend()` ve `append()` metodlar\u0131n\u0131n kullan\u0131m\u0131n\u0131 do\u011fru bir \u015fekilde test etmektedir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol a\u015famas\u0131 'PASS' durumuyla tamamland\u0131 ve g\u00f6rev kapat\u0131ld\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "005",
+        "title": "Insert Metodu Bilgi Kartlar\u0131",
+        "description": "Python'daki 'insert' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131 bir \u00f6nceki ad\u0131mda g\u00f6revi ald\u0131 ve \u015fimdi i\u00e7erik olu\u015fturucuya bilgi kartlar\u0131n\u0131 \u00fcretmesi i\u00e7in y\u00f6nlendirilmesi gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'insert' list metodu i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturdum. Kartlar, metodun ne i\u015fe yarad\u0131\u011f\u0131n\u0131 ve nas\u0131l kullan\u0131ld\u0131\u011f\u0131n\u0131 a\u00e7\u0131klamaktad\u0131r.",
+                "code": "TERM: insert() metodu\nDEFINITION: Bir listenin belirli bir indeksine belirtilen bir \u00f6\u011feyi eklemek i\u00e7in kullan\u0131l\u0131r. Mevcut \u00f6\u011feler sa\u011fa do\u011fru kayd\u0131r\u0131l\u0131r.\n\nTERM: insert() metodu kullan\u0131m\u0131\nDEFINITION: `liste.insert(indeks, \u00f6\u011fe)` \u015feklinde kullan\u0131l\u0131r. `indeks`, \u00f6\u011fenin eklenece\u011fi konumu, `\u00f6\u011fe` ise eklenecek de\u011feri belirtir. \u0130ndeks negatif olabilir; -1 listenin sonunu, -2 sondan bir \u00f6nceki eleman\u0131 ifade eder.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu bilgi kartlar\u0131n\u0131 \u00fcretti ve kalite kontrol a\u015famas\u0131na ge\u00e7mesi gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, Python'daki 'insert()' metodunu do\u011fru bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. \u0130lk kart metodun temel i\u015flevini, ikinci kart ise kullan\u0131m\u0131n\u0131 ve indeksin nas\u0131l \u00e7al\u0131\u015ft\u0131\u011f\u0131n\u0131 detayland\u0131rmaktad\u0131r. A\u00e7\u0131klamalar net, do\u011fru ve konuyla ilgilidir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol a\u015famas\u0131 ba\u015far\u0131yla tamamland\u0131\u011f\u0131 i\u00e7in g\u00f6rev sonland\u0131r\u0131ld\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "006",
+        "title": "Insert Metodu \u00c7oktan Se\u00e7meli Sorular",
+        "description": "Python'daki 'insert' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131dan gelen ilk g\u00f6rev ve ek bir i\u015faret\u00e7i yok, bu nedenle i\u00e7erik olu\u015fturucuya y\u00f6nlendiriliyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'insert' list metodu hakk\u0131nda 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru ba\u015far\u0131yla olu\u015fturuldu.",
+                "code": "QUESTION: Python'da bir listeye belirli bir indekse eleman eklemek i\u00e7in hangi metot kullan\u0131l\u0131r?\nA) append()\nB) extend()\nC) insert()\nD) add()\nANSWER: C\n\nQUESTION: A\u015fa\u011f\u0131daki kod par\u00e7ac\u0131\u011f\u0131nda, `my_list.insert(1, 'yeni')` komutu \u00e7al\u0131\u015ft\u0131r\u0131ld\u0131ktan sonra `my_list`'in son hali ne olur?\n`my_list = ['a', 'b', 'c']`\nA) ['yeni', 'a', 'b', 'c']\nB) ['a', 'b', 'c', 'yeni']\nC) ['a', 'yeni', 'b', 'c']\nD) ['yeni', 'a', 'b', 'c', 'yeni']\nANSWER: C",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu sorular\u0131 ba\u015far\u0131yla olu\u015fturdu ve bir sonraki ad\u0131m kalite kontrol\u00fcd\u00fcr.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Kalite kontrol\u00fc tamamland\u0131. Olu\u015fturulan sorular do\u011frudur ve Python'daki 'insert' metodu ile uyumludur. Sorular, metodun kullan\u0131m amac\u0131n\u0131 ve belirli bir indekse eleman ekleme i\u015flevini do\u011fru bir \u015fekilde yans\u0131tmaktad\u0131r. \u0130kinci soru, metodun indekse g\u00f6re eleman ekleme davran\u0131\u015f\u0131n\u0131 \u00f6rneklemektedir ve verilen cevap do\u011frudur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol ajan\u0131 g\u00f6revin 'PASS' olarak tamamland\u0131\u011f\u0131n\u0131 belirtti ve g\u00f6rev kapat\u0131ld\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "007",
+        "title": "Remove Metodu Bilgi Kartlar\u0131",
+        "description": "Python'daki 'remove' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131dan gelen ilk talep, do\u011frudan i\u00e7erik \u00fcretimine ge\u00e7ilmesini gerektiriyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'remove' list metodu hakk\u0131nda 2 adet bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: remove() metodu\nDEFINITION: Bir listenin i\u00e7inden belirtilen de\u011feri i\u00e7eren ilk \u00f6\u011feyi siler. E\u011fer de\u011fer listede yoksa ValueError hatas\u0131 verir.\n\nTERM: remove() metodu kullan\u0131m\u0131\nDEFINITION: remove() metodu, silinecek \u00f6\u011fenin de\u011ferini arg\u00fcman olarak al\u0131r. \u00d6rne\u011fin: `liste.remove(de\u011fer)`.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik \u00fcreticisi taraf\u0131ndan bilgi kartlar\u0131 olu\u015fturuldu ve kalite kontrol a\u015famas\u0131na ge\u00e7ildi.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131 do\u011frudur. 'remove()' metodunun i\u015flevi ve kullan\u0131m\u0131 net bir \u015fekilde a\u00e7\u0131klanm\u0131\u015ft\u0131r. Hata durumu (ValueError) da belirtilmi\u015ftir. \u00d6\u011frenci seviyesine uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol a\u015famas\u0131 ba\u015far\u0131yla tamamland\u0131 ve i\u00e7erik onayland\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "008",
+        "title": "Remove Metodu \u00c7oktan Se\u00e7meli Sorular",
+        "description": "Python'daki 'remove' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_planner",
+                "reason": "G\u00f6rev yeni ba\u015flat\u0131ld\u0131 ve i\u00e7erik planlamas\u0131 i\u00e7in i\u00e7erik planlay\u0131c\u0131ya y\u00f6nlendiriliyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_planner",
+                "content": "Python'daki `remove()` list metodunu test etmek amac\u0131yla, orta d\u00fczey zorlukta, konuyu iyi kavramay\u0131 hedefleyen 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015fturulacakt\u0131r. Her sorunun do\u011fru cevab\u0131 rastgele bir se\u00e7enekte yer alacakt\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131, i\u00e7erik olu\u015fturucuya sorular\u0131 \u00fcretmesi i\u00e7in talimat verdi ve bu, bir sonraki mant\u0131ksal ad\u0131md\u0131r.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki `remove()` list metodu ile ilgili 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015fturdum. Sorular orta d\u00fczey zorlukta olup, konuyu iyi kavramay\u0131 hedeflemektedir. Her sorunun do\u011fru cevab\u0131 rastgele bir se\u00e7enekte yer almaktad\u0131r.",
+                "code": "QUESTION: Bir Python listesinden belirli bir de\u011feri kald\u0131rmak i\u00e7in `remove()` metodu kullan\u0131l\u0131r. A\u015fa\u011f\u0131daki kod par\u00e7ac\u0131\u011f\u0131nda `my_list = [10, 20, 30, 20, 40]` ve ard\u0131ndan `my_list.remove(20)` komutu \u00e7al\u0131\u015ft\u0131r\u0131l\u0131rsa, `my_list`'in son hali ne olur?\nA) [10, 30, 20, 40]\nB) [10, 20, 30, 40]\nC) [10, 20, 20, 40]\nD) [10, 30, 40]\nANSWER: A\n\nQUESTION: `remove()` metodu bir listede birden fazla kez bulunan bir de\u011feri kald\u0131rmak istedi\u011finde ne yapar?\nA) De\u011ferin listedeki t\u00fcm \u00f6rneklerini kald\u0131r\u0131r.\nB) De\u011ferin ilk kar\u015f\u0131la\u015ft\u0131\u011f\u0131 \u00f6rne\u011fini kald\u0131r\u0131r ve i\u015flemi sonland\u0131r\u0131r.\nC) De\u011fer bulunamazsa bir hata (ValueError) f\u0131rlat\u0131r.\nD) De\u011ferin son kar\u015f\u0131la\u015ft\u0131\u011f\u0131 \u00f6rne\u011fini kald\u0131r\u0131r.\nANSWER: B",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu sorular\u0131 \u00fcretti ve \u015fimdi kalite kontrol ajans\u0131 bu sorular\u0131 de\u011ferlendirecek.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "\u0130lk soruda, `my_list.remove(20)` komutu \u00e7al\u0131\u015ft\u0131r\u0131ld\u0131\u011f\u0131nda listenin ilk kar\u015f\u0131la\u015ft\u0131\u011f\u0131 20'yi kald\u0131r\u0131r. Bu nedenle `[10, 30, 20, 40]` do\u011fru sonu\u00e7 olmal\u0131d\u0131r. Ancak cevap A olarak i\u015faretlenmi\u015f ve A \u015f\u0131kk\u0131 `[10, 30, 20, 40]`'d\u0131r. Bu, do\u011fru cevab\u0131n do\u011fru \u015f\u0131kka i\u015faretlendi\u011fi anlam\u0131na gelir. Fakat sorunun kendisinde bir eksiklik var. `remove()` metodu ilk e\u015fle\u015feni kald\u0131r\u0131r. Bu durumda ilk 20 kald\u0131r\u0131lacakt\u0131r ve liste `[10, 30, 20, 40]` olur. Cevap A do\u011frudur. Ancak, sorunun ifadesi `my_list = [10, 20, 30, 20, 40]` ve `my_list.remove(20)` komutu \u00e7al\u0131\u015ft\u0131r\u0131l\u0131rsa `my_list`'in son hali ne olur? \u015feklindedir. Bu durumda ilk 20 kald\u0131r\u0131laca\u011f\u0131ndan liste `[10, 30, 20, 40]` olmal\u0131d\u0131r. Cevap A do\u011frudur. Ancak verilen cevap A \u015f\u0131kk\u0131 `[10, 30, 20, 40]` olarak i\u015faretlenmi\u015f. Bu, do\u011fru cevab\u0131n do\u011fru \u015f\u0131kka i\u015faretlendi\u011fi anlam\u0131na gelir. Sorunun kendisiyle ilgili bir problem yok, ancak cevap \u015f\u0131klar\u0131n\u0131n yerle\u015fimi ve do\u011fru cevap i\u015fareti kontrol edildi\u011finde sorun yok. \n\n\u0130kinci soruda, `remove()` metodunun birden fazla kez bulunan bir de\u011feri kald\u0131rma davran\u0131\u015f\u0131 soruluyor. `remove()` metodu sadece ilk kar\u015f\u0131la\u015ft\u0131\u011f\u0131 de\u011feri kald\u0131r\u0131r. Bu nedenle B \u015f\u0131kk\u0131 do\u011fru cevapt\u0131r ve do\u011fru olarak i\u015faretlenmi\u015ftir. Di\u011fer \u015f\u0131klar ise `remove()` metodunun i\u015fleyi\u015fine uymayan yanl\u0131\u015f bilgiler i\u00e7ermektedir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol ajans\u0131 taraf\u0131ndan yap\u0131lan inceleme sonucunda sorular\u0131n durumu 'PASS' olarak i\u015faretlendi ve g\u00f6rev kapat\u0131ld\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "009",
+        "title": "Pop Metodu Bilgi Kartlar\u0131",
+        "description": "Python'daki 'pop' list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_planner",
+                "reason": "\u0130lk ad\u0131m olarak, i\u00e7erik planlay\u0131c\u0131n\u0131n konuyu ve istenen \u00e7\u0131kt\u0131 say\u0131s\u0131n\u0131 anlamas\u0131 gerekiyor.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_planner",
+                "content": {
+                    "topic_name": "Python List 'pop()' Metodu",
+                    "difficulty_level": "temel",
+                    "expected_format": "bilgi kart\u0131",
+                    "number_of_items": 2,
+                    "flashcards": [
+                        {
+                            "term": "pop() Metodu - Genel Tan\u0131m",
+                            "definition": "Python listelerindeki 'pop()' metodu, belirtilen indeksteki \u00f6\u011feyi listeden kald\u0131r\u0131r ve bu kald\u0131r\u0131lan \u00f6\u011feyi d\u00f6nd\u00fcr\u00fcr. E\u011fer indeks belirtilmezse, varsay\u0131lan olarak listenin son \u00f6\u011fesini kald\u0131r\u0131r ve d\u00f6nd\u00fcr\u00fcr."
+                        },
+                        {
+                            "term": "pop() Metodu - Kullan\u0131m ve \u00d6rnekler",
+                            "definition": "pop() metodu, bir \u00f6\u011feyi hem kald\u0131rmak hem de kullanmak istedi\u011finizde kullan\u0131\u015fl\u0131d\u0131r. \u00d6rne\u011fin: \n`my_list = [10, 20, 30]\nremoved_item = my_list.pop(1) # removed_item = 20, my_list = [10, 30]\nlast_item = my_list.pop() # last_item = 30, my_list = [10]`\nBu metot, listeden \u00e7\u0131kar\u0131lan \u00f6\u011feyi d\u00f6nd\u00fcrd\u00fc\u011f\u00fc i\u00e7in, bu \u00f6\u011fe \u00fczerinde ba\u015fka i\u015flemler yapman\u0131za olanak tan\u0131r."
+                        }
+                    ]
+                },
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131 taraf\u0131ndan sa\u011flanan i\u00e7erik olu\u015fturucuya g\u00f6nderilmeye haz\u0131rd\u0131r ve kalite kontrol a\u015famas\u0131na ge\u00e7ilmelidir.",
+                "guard_triggered": true
+            },
+            {
+                "author": "content_generator",
+                "content": "Python list metodunu a\u00e7\u0131klayan 2 adet bilgi kart\u0131 ba\u015far\u0131yla olu\u015fturuldu.",
+                "code": "TERM: pop() Metodu - Genel Tan\u0131m\nDEFINITION: Python listelerindeki 'pop()' metodu, belirtilen indeksteki \u00f6\u011feyi listeden kald\u0131r\u0131r ve bu kald\u0131r\u0131lan \u00f6\u011feyi d\u00f6nd\u00fcr\u00fcr. E\u011fer indeks belirtilmezse, varsay\u0131lan olarak listenin son \u00f6\u011fesini kald\u0131r\u0131r ve d\u00f6nd\u00fcr\u00fcr.\n\nTERM: pop() Metodu - Kullan\u0131m ve \u00d6rnekler\nDEFINITION: pop() metodu, bir \u00f6\u011feyi hem kald\u0131rmak hem de kullanmak istedi\u011finizde kullan\u0131\u015fl\u0131d\u0131r. \u00d6rne\u011fin: \n`my_list = [10, 20, 30]\nremoved_item = my_list.pop(1) # removed_item = 20, my_list = [10, 30]\nlast_item = my_list.pop() # last_item = 30, my_list = [10]`\nBu metot, listeden \u00e7\u0131kar\u0131lan \u00f6\u011feyi d\u00f6nd\u00fcrd\u00fc\u011f\u00fc i\u00e7in, bu \u00f6\u011fe \u00fczerinde ba\u015fka i\u015flemler yapman\u0131za olanak tan\u0131r.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu bilgi kartlar\u0131n\u0131 ba\u015far\u0131yla \u00fcretti ve \u015fimdi kalite kontrol a\u015famas\u0131na ge\u00e7me zaman\u0131.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, Python'daki 'pop()' metodu hakk\u0131nda do\u011fru ve anla\u015f\u0131l\u0131r bilgiler i\u00e7ermektedir. Tan\u0131mlar net, \u00f6z ve konuyla ilgilidir. \u0130lk bilgi kart\u0131 genel bir tan\u0131m sunarken, ikinci bilgi kart\u0131 pratik kullan\u0131mlar ve \u00f6rnekler ile metodu peki\u015ftirmektedir. Verilen \u00f6rnekler anla\u015f\u0131l\u0131r ve do\u011frudur. Hedeflenen temel seviye i\u00e7in uygundur. Format gereksinimleri kar\u015f\u0131lanm\u0131\u015ft\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol a\u015famas\u0131 'PASS' olarak i\u015faretlendi ve g\u00f6rev kapat\u0131ld\u0131.",
+                "guard_triggered": false
+            }
+        ]
+    },
+    {
+        "id": "010",
+        "title": "Pop Metodu \u00c7oktan Se\u00e7meli Sorular",
+        "description": "Python'daki 'pop' list metodunu test eden 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "orchestrator",
+                "decision": "route_to_planner",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131s\u0131, 'pop' metoduyla ilgili \u00e7oktan se\u00e7meli sorular\u0131n olu\u015fturulmas\u0131 i\u00e7in ilk ad\u0131m\u0131 atmal\u0131d\u0131r.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_planner",
+                "content": "Python'daki 'pop' metodu hakk\u0131nda 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru planlanm\u0131\u015ft\u0131r. Her soru i\u00e7in 4 se\u00e7enek sunulacak ve do\u011fru cevap rastgele bir konuma yerle\u015ftirilecektir. Sorular, metodun i\u015fleyi\u015fini, arg\u00fcman al\u0131p almad\u0131\u011f\u0131n\u0131 ve d\u00f6nd\u00fcrd\u00fc\u011f\u00fc de\u011feri kapsayacakt\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_generator",
+                "reason": "\u0130\u00e7erik planlay\u0131c\u0131s\u0131, 'pop' metoduyla ilgili 2 adet \u00e7oktan se\u00e7meli soru i\u00e7in plan\u0131 haz\u0131rlam\u0131\u015ft\u0131r ve i\u00e7erik olu\u015fturucuya y\u00f6nlendirilmektedir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "content_generator",
+                "content": "Python'daki 'pop' metodu hakk\u0131nda 2 adet 4 \u015f\u0131kl\u0131 \u00e7oktan se\u00e7meli soru olu\u015fturuldu. Sorular metodun i\u015fleyi\u015fini, arg\u00fcman kullan\u0131m\u0131n\u0131 ve geri d\u00f6n\u00fc\u015f de\u011ferini kapsamaktad\u0131r.",
+                "code": "QUESTION: Python'da bir listenin 'pop()' metodu \u00e7a\u011fr\u0131ld\u0131\u011f\u0131nda ne olur?\nA) Listenin ba\u015f\u0131ndaki ilk eleman\u0131 siler ve o eleman\u0131 d\u00f6nd\u00fcr\u00fcr.\nB) Listenin sonundaki son eleman\u0131 siler ve o eleman\u0131 d\u00f6nd\u00fcr\u00fcr.\nC) Belirtilen indeksteki eleman\u0131 siler ve o eleman\u0131 d\u00f6nd\u00fcr\u00fcr.\nD) Listeyi bo\u015falt\u0131r ve None d\u00f6nd\u00fcr\u00fcr.\nANSWER: B\n\nQUESTION: 'my_list = [10, 20, 30, 40]' listesi \u00fczerinde my_list.pop(1) komutu \u00e7al\u0131\u015ft\u0131r\u0131ld\u0131\u011f\u0131nda listenin ve d\u00f6nen de\u011ferin durumu ne olur?\nA) Liste: [10, 30, 40], D\u00f6nen De\u011fer: 20\nB) Liste: [10, 20, 40], D\u00f6nen De\u011fer: 30\nC) Liste: [10, 20, 30], D\u00f6nen De\u011fer: 40\nD) Liste: [20, 30, 40], D\u00f6nen De\u011fer: 10\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "route_to_checker",
+                "reason": "\u0130\u00e7erik olu\u015fturucu, Python'daki 'pop' metodu hakk\u0131nda 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturmu\u015ftur ve bu sorular kalite kontrol\u00fcne g\u00f6nderilmektedir.",
+                "guard_triggered": false
+            },
+            {
+                "author": "quality_checker",
+                "content": "Kalite kontrol\u00fc tamamland\u0131. Olu\u015fturulan sorular\u0131n tamam\u0131 do\u011frudur, a\u00e7\u0131k ve anla\u015f\u0131l\u0131rd\u0131r. 'pop' metodunun i\u015fleyi\u015fini, arg\u00fcman kullan\u0131m\u0131n\u0131 ve geri d\u00f6n\u00fc\u015f de\u011ferini do\u011fru bir \u015fekilde test etmektedir. Sorular i\u00e7erik plan\u0131na uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            },
+            {
+                "author": "orchestrator",
+                "decision": "mark_done",
+                "reason": "Kalite kontrol ajan\u0131, olu\u015fturulan i\u00e7eri\u011fin t\u00fcm gereksinimleri kar\u015f\u0131lad\u0131\u011f\u0131n\u0131 ve ba\u015far\u0131l\u0131 oldu\u011funu belirtmi\u015ftir. Bu nedenle g\u00f6rev tamamlanm\u0131\u015ft\u0131r.",
+                "guard_triggered": false
+            }
+        ]
+    }
+]

@@ -1,0 +1,5 @@
+TERM: Dizi Tanımlama ve Başlatma
+DEFINITION: Java'da bir dizi, aynı türden birden çok öğeyi depolamak için kullanılan sabit boyutlu bir veri yapısıdır. Bir dizi tanımlamak için tür adı, ardından köşeli parantezler ve ardından dizi adı kullanılır. Başlatma ise süslü parantezler içinde virgülle ayrılmış değerlerle yapılır. Örneğin: `int[] sayilar = {1, 2, 3, 4, 5};`
+
+TERM: Dizi Elemanlarına Erişim
+DEFINITION: Java'da bir dizi içindeki elemanlara, dizinin adını ve elemanın indeksini (0'dan başlayan) kullanarak erişilir. İndeks, köşeli parantezler içine yazılır. Elemanlar okunabilir ve atama operatörü kullanılarak güncellenebilir. Örneğin: `int ilkEleman = sayilar[0];` veya `sayilar[1] = 10;`

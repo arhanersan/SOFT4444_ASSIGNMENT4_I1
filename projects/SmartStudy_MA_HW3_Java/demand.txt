@@ -1,0 +1,23 @@
+## Project Overview
+Java programlama dilini yeni öğrenen üniversite birinci sınıf öğrencileri için ders materyali oluşturulması.
+
+## Objectives
+Öğrencilerin belirtilen Java programlama konularında temel bilgi ve anlayış kazanmalarını sağlamak.
+
+## Technical Requirements
+- Çıktı Formatı: Düz metin dosyaları (flashcards.txt ve quiz.txt).
+- Her konu için 2 adet bilgi kartı (flashcard).
+- Her konu için 2 adet çoktan seçmeli soru (quiz).
+- Kod içermeyen, yalnızca eğitici metin içeriği.
+
+## Assumptions
+- Öğrencilerin temel bilgisayar okuryazarlığına sahip olduğu varsayılmaktadır.
+- Öğrencilerin Java geliştirme ortamı (IDE veya derleyici) kurma konusunda yardıma ihtiyaç duymayacağı varsayılmaktadır.
+
+## Constraints
+- Oluşturulacak materyal yalnızca belirtilen konuları kapsayacaktır.
+- Materyalde kod örnekleri yer almayacaktır.
+- Dosya adları 'flashcards.txt' ve 'quiz.txt' olacaktır.
+
+## Similar Past Projects
+[PROJECT_001: Calculator System] - Bu proje, ders materyali oluşturma projesi olmasa da, modülerlik, girdi doğrulama ve veri depolama gibi yazılım geliştirme prensipleri açısından referans alınabilir. Ancak, bu proje daha çok uygulama geliştirmeye odaklıdır, ders materyali oluşturma projesinin gerektirdiği eğitimsel içerik üretimi ve pedagojik yaklaşımlardan farklıdır. Bu nedenle, doğrudan bir model olarak kullanılamaz ancak genel proje yönetimi ve dokümantasyon açısından ilham verebilir.

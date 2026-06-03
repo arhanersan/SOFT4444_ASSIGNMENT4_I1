@@ -1,0 +1,15 @@
+SORU 1:
+Bubble Sort algoritmasının temel çalışma prensibi nedir?
+A) Dizideki en küçük elemanı bulup doğru pozisyonuna yerleştirir.
+B) Ardışık iki elemanı karşılaştırarak yer değiştirir ve bu işlemi dizi sonuna kadar tekrarlar.
+C) Diziyi ikiye bölerek her bir alt diziyi sıralar ve sonra birleştirir.
+D) Rastgele seçilen bir elemanın etrafında diziyi yeniden düzenler.
+CEVAP: B
+
+SORU 2:
+Selection Sort algoritması, bir diziyi sıralarken her adımda ne yapar?
+A) Yerine konulacak en küçük elemanı bulur ve dizinin başındaki elemanla yer değiştirir.
+B) Ardışık elemanları karşılaştırarak küçük olanı sola alır.
+C) Diziyi ikiye böler ve her yarısını özyinelemeli olarak sıralar.
+D) Dizideki tüm elemanları geçici bir listede saklar ve sonra sıralı olarak geri ekler.
+CEVAP: A

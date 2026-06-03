@@ -1,0 +1,13 @@
+QUESTION: Python'da bir listeye belirli bir indekse eleman eklemek için hangi metot kullanılır?
+A) append()
+B) extend()
+C) insert()
+D) add()
+ANSWER: C
+
+QUESTION: `my_list = [1, 2, 3]` listesine 1. indekse 5 değerini eklemek için doğru kod hangisidir?
+A) my_list.insert(5, 1)
+B) my_list.insert(1, 5)
+C) my_list.append(1, 5)
+D) my_list.extend(1, 5)
+ANSWER: B

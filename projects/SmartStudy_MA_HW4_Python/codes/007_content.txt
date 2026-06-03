@@ -1,0 +1,11 @@
+TERM: remove metodu
+DEFINITION: Python'da bir listenin ilk öğesini, belirtilen değere göre silmek için kullanılan bir metottur. Eğer listede belirtilen değerden birden fazla varsa, yalnızca ilk karşılaşılan öğeyi siler. Metodun herhangi bir değer döndürmediğini unutmayın.
+
+TERM: remove metodu örneği
+DEFINITION: Liste = [10, 20, 30, 20, 40]
+print(f"Silmeden önceki liste: {Liste}")
+Liste.remove(20)  # Listenin ilk 20 öğesini siler
+print(f"Silme işleminden sonraki liste: {Liste}")
+# Çıktı:
+# Silmeden önceki liste: [10, 20, 30, 20, 40]
+# Silme işleminden sonraki liste: [10, 30, 20, 40]

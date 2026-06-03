@@ -1,0 +1,66 @@
+{
+  "project_name": "SmartStudy_MA_HW4_Python_3",
+  "latency": {
+    "total_seconds": 180.37,
+    "minutes": 3.01
+  },
+  "coverage": {
+    "percentage": 0.0,
+    "produced_items": 10,
+    "requested_items": 0
+  },
+  "api_usage": {
+    "total_calls": 69,
+    "prompt_tokens": 108075,
+    "completion_tokens": 11034,
+    "total_tokens": 119109,
+    "estimated_cost_usd": 0.2382
+  },
+  "errors_and_retries": {
+    "retry_attempts": 4,
+    "error_rate_percent": 5.8,
+    "api_errors": 4
+  },
+  "quality_checks": {
+    "rejection_count": 1,
+    "revision_cycles": 1
+  },
+  "user_interactions": {
+    "interventions": 1
+  },
+  "tasks": {
+    "total_processed": 10,
+    "passed": 10,
+    "blocked": 0,
+    "pass_rate_percent": 100.0
+  },
+  "agent_calls": {
+    "orchestrator": 0,
+    "topic_agent": 0,
+    "content_planner": 0,
+    "content_generator": 0,
+    "quality_checker": 0
+  },
+  "error_details": [
+    {
+      "agent": "Orchestrator",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780062186.0872757
+    },
+    {
+      "agent": "Orchestrator",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780062196.7673275
+    },
+    {
+      "agent": "Orchestrator",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780062290.255994
+    },
+    {
+      "agent": "Orchestrator",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780062338.94297
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+Soru 1:
+Aşağıdaki kod parçacığında `liste1` nesnesinin `extend` metodu uygulandıktan sonraki son hali ne olur?
+
+```python
+liste1 = [1, 2, 3]
+liste2 = [4, 5]
+liste1.extend(liste2)
+```
+
+Seçenekler:
+    A) [1, 2, 3, [4, 5]]
+    B) [1, 2, 3, 4, 5]
+    C) [4, 5, 1, 2, 3]
+    D) Hata verir
+Doğru Cevap: B
+
+Soru 2:
+Python'da bir listeye başka bir listenin tüm elemanlarını tek tek eklemek için `extend()` metodu kullanılır. Peki, bir listeye sadece tek bir öğeyi eklemek için hangi metod kullanılır ve bu `extend()`'den nasıl farklılaşır?
+
+Seçenekler:
+    A) `append()`: Tek bir öğeyi listenin sonuna ekler. `extend()` ise bir iterable'ın elemanlarını ekler.
+    B) `insert()`: Belirli bir indekse öğe ekler.
+    C) `+` operatörü: İki listeyi birleştirerek yeni bir liste oluşturur, orijinal listeleri değiştirmez.
+    D) `remove()`: Listeden belirtilen öğeyi kaldırır.
+Doğru Cevap: A

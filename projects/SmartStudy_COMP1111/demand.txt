@@ -1,0 +1,25 @@
+## Proje Özeti
+Bu proje, Java programlamaya yeni başlayan üniversite öğrencileri için ders materyali oluşturmayı amaçlamaktadır. Materyal, belirtilen konuları kapsayacak şekilde 2 bilgi kartı (flashcard) ve 2 çoktan seçmeli soru içerecektir.
+
+## Hedefler
+*   Java'daki temel programlama kavramlarını öğretmek.
+*   Öğrencilerin değişkenler, veri tipleri, kontrol yapıları, metotlar, diziler, özyineleme, arama ve sıralama algoritmaları gibi konuları anlamalarına yardımcı olmak.
+*   Bilgi kartları ve çoktan seçmeli sorular aracılığıyla öğrenmeyi pekiştirmek.
+
+## Teknik Gereksinimler
+*   **Çıktı Formatı:** Her konu için düz metin dosyaları oluşturulacaktır.
+    *   `flashcards.txt`: Bilgi kartları (tanımlar ve kısa örnekler).
+    *   `quiz.txt`: Çoktan seçmeli sorular (soru, seçenekler ve doğru cevap).
+*   **İçerik:** Sadece tanımlar ve örnekler, kavramsal açıklamalar ve kod içermeyecektir.
+
+## Varsayımlar
+*   Öğrencilerin temel bilgisayar kullanım bilgisine sahip olduğu varsayılmaktadır.
+*   Java'nın temel sözdizimi ve programlama mantığına aşina olmadıkları varsayılmaktadır.
+
+## Kısıtlar
+*   Oluşturulacak materyal sadece düz metin formatında olacaktır.
+*   Her konu için sadece 2 bilgi kartı ve 2 çoktan seçmeli soru üretilecektir.
+*   Karmaşık kod örnekleri veya diyagramlar dahil edilmeyecektir.
+
+## Benzer Geçmiş Projeler
+*   **CALC-2023-001: Hesap Makinesi Sistemi:** Bu proje, komut satırı tabanlı bir hesap makinesi uygulaması geliştirmiştir. Öğrenilen dersler arasında iş mantığını depolama mantığından ayırmak ve kullanıcı girdisini doğrulamak yer almaktadır. Bu proje, ders materyali oluştururken net ve modüler bir yaklaşım benimseme konusunda ilham verebilir. Ancak, bu proje kod odaklıyken, talep edilen proje daha çok kavramsal ve açıklayıcı ders materyaline odaklanmaktadır.

@@ -1,0 +1,46 @@
+TERM: for Döngüsü (Java)
+DEFINITION: Java'da belirli bir sayıda tekrarlanması gereken işlemler için kullanılan bir döngü yapısıdır. Üç ana bölümden oluşur: başlatma (döngü değişkeninin ilk değeri), koşul (döngünün devam etmesi için kontrol edilen durum) ve artırma/azaltma (her döngü adımında döngü değişkeninin aldığı yeni değer). Genellikle bir dizi üzerinde işlem yaparken veya belirli bir sayıda tekrar gerektiğinde kullanılır.
+
+Örnek:
+```java
+for (int i = 0; i < 5; i++) {
+    System.out.println("Sayı: " + i);
+}
+```
+Bu döngü, i değişkeni 0'dan başlayarak 4'e kadar (5'ten küçük olduğu sürece) ekrana "Sayı: " ve ardından i'nin değerini yazdırır.
+
+
+TERM: while ve do-while Döngüleri (Java)
+DEFINITION: 
+`while` Döngüsü: Bir koşul doğru olduğu sürece kod bloğunu tekrarlayan bir döngüdür. Döngüye girmeden önce koşulu kontrol eder. Eğer koşul ilk başta yanlışsa, döngü bloğu hiç çalışmaz.
+Sözdizimi:
+```java
+while (kosul) {
+    // çalıştırılacak kod
+}
+```
+Örnek:
+```java
+int sayac = 0;
+while (sayac < 3) {
+    System.out.println("while döngüsü: " + sayac);
+    sayac++;
+}
+```
+
+`do-while` Döngüsü: Bir koşul doğru olduğu sürece kod bloğunu tekrarlar, ancak koşulu döngü bloğunun sonunda kontrol eder. Bu nedenle, döngü bloğu her zaman en az bir kez çalışır.
+Sözdizimi:
+```java
+do {
+    // çalıştırılacak kod
+} while (kosul);
+```
+Örnek:
+```java
+int sayac2 = 0;
+do {
+    System.out.println("do-while döngüsü: " + sayac2);
+    sayac2++;
+} while (sayac2 < 3);
+```
+Temel Fark: `while` döngüsü koşulu başta kontrol ederken, `do-while` döngüsü koşulu sonda kontrol eder ve bu nedenle döngü gövdesini en az bir kez çalıştırır.

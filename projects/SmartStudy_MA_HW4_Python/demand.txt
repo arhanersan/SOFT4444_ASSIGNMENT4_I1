@@ -1,0 +1,24 @@
+## Proje Genel Bakış
+Bu proje, Python'da liste metotları üzerine yeni başlayanlar için eğitici materyaller oluşturmayı amaçlamaktadır.
+
+## Hedefler
+1. Python'daki `append`, `extend`, `insert`, `remove` ve `pop` liste metotlarını açıklayan bilgi kartları oluşturmak.
+2. Bu liste metotları üzerine, her biri için ikişer adet çoktan seçmeli soru içeren bir quiz oluşturmak.
+3. Tüm materyalleri, bilgi kartlarını `flashcards.txt` ve quiz sorularını `quiz.txt` dosyalarına kaydederek sunmak.
+
+## Teknik Gereksinimler
+*   **Çıktı Formatı:** Düz metin dosyaları (`flashcards.txt` ve `quiz.txt`).
+*   **İçerik:** Kod örnekleri olmadan, yalnızca eğitici metin içeriği.
+
+## Varsayımlar
+*   Kullanıcıların temel Python bilgisine sahip olduğu varsayılmaktadır.
+*   Her konu için 2 bilgi kartı ve 2 çoktan seçmeli soru üretilecektir.
+
+## Kısıtlamalar
+*   Üretilen materyaller yalnızca belirtilen konuları (`append`, `extend`, `insert`, `remove`, `pop`) kapsayacaktır.
+*   Çıktı formatı düz metin dosyaları ile sınırlıdır.
+
+## Benzer Geçmiş Projeler
+*   **Proje ID:** CALC-2023-001 (Hesap Makinesi Sistemi)
+    *   **Açıklama:** Bu proje, komut satırı tabanlı bir hesap makinesi uygulaması geliştirmiştir. Temel aritmetik işlemler ve hesaplama geçmişinin JSON dosyasına kaydedilmesi gibi özellikler içermiştir.
+    *   **Öğrenilen Dersler:** İş mantığını depolama mantığından ayırmanın önemi, kullanıcı girdisini doğrulama ve try/except bloklarının dosya işlemleri için kullanılması gibi dersler çıkarılmıştır. Bu projeden, içeriği net ve anlaşılır bir şekilde yapılandırma ve sunma konusunda ilham alınabilir.

@@ -1,0 +1,28 @@
+TERM: Bubble Sort
+DEFINITION: Bubble Sort, komşu elemanları tekrar tekrar karşılaştırıp yer değiştirerek diziyi sıralayan basit bir sıralama algoritmasıdır. En büyük (veya en küçük) elemanlar her geçişte dizinin sonuna (veya başına) doğru "kabarcıklanır".
+
+Çalışma Prensibi:
+1. Dizinin başından başlayarak, yan yana duran iki eleman karşılaştırılır.
+2. Eğer soldaki eleman sağdakinden büyükse (artan sıralama için), yerleri değiştirilir.
+3. Bu işlem dizinin sonuna kadar devam eder. Bir geçiş sonunda en büyük eleman en sona yerleşmiş olur.
+4. Bir sonraki geçişte, dizinin son elemanı hariç tutulur ve işlem tekrarlanır.
+5. Dizi tamamen sıralanana kadar bu geçişler devam eder.
+
+Basit Örnek: [5, 1, 4, 2, 8]
+- İlk geçiş: (1, 5, 4, 2, 8) -> (1, 4, 5, 2, 8) -> (1, 4, 2, 5, 8) -> (1, 4, 2, 5, 8)  (En büyük eleman 8 sona gitti)
+- İkinci geçiş: (1, 4, 2, 5) -> (1, 2, 4, 5) (En büyük eleman 5 sona gitti)
+- Ve böyle devam eder.
+
+TERM: Selection Sort
+DEFINITION: Selection Sort, diziyi sıralamak için dizinin sıralanmamış kısmındaki en küçük (veya en büyük) elemanı bulup, onu sıralanmamış kısmın başına yerleştiren bir sıralama algoritmasıdır.
+
+Çalışma Prensibi:
+1. Dizinin tamamı taranarak en küçük eleman bulunur ve dizinin ilk elemanıyla yer değiştirilir. Böylece ilk eleman sıralanmış olur.
+2. Dizinin geri kalanı (ikinci elemandan başlayarak) taranarak bu kez en küçük eleman bulunur ve dizinin ikinci elemanıyla yer değiştirilir. İkinci eleman da sıralanmış olur.
+3. Bu işlem, dizinin sonuna kadar tekrarlanır. Her adımda, sıralanmamış kısmın başındaki eleman, o kısmın en küçük elemanıyla yer değiştirir.
+
+Basit Örnek: [5, 1, 4, 2, 8]
+- İlk adım: En küçük eleman 1. Yer değiştirme: [1, 5, 4, 2, 8]
+- İkinci adım (kalan kısım [5, 4, 2, 8]): En küçük eleman 2. Yer değiştirme: [1, 2, 4, 5, 8]
+- Üçüncü adım (kalan kısım [4, 5, 8]): En küçük eleman 4. Yer değiştirme: [1, 2, 4, 5, 8]
+- Ve böyle devam eder.

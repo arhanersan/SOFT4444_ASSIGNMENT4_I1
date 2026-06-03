@@ -1,0 +1,10 @@
+TERM: pop metodu (Liste)
+DEFINITION: Bir listenin son elemanını listeden çıkarır ve bu elemanı döndürür. Eğer liste boşsa bir IndexError hatası verir. İsteğe bağlı olarak bir indeks belirtilirse, belirtilen indeksteki elemanı çıkarır ve döndürür.
+
+TERM: pop metodu (Sözlük)
+DEFINITION: Bir sözlükten belirtilen anahtara sahip anahtar-değer çiftini çıkarır ve anahtarın değerini döndürür. Eğer anahtar sözlükte yoksa ve varsayılan bir değer belirtilmemişse bir KeyError hatası verir. Varsayılan bir değer belirtilirse, anahtar bulunamazsa bu değer döndürülür.
+
+Kullanım Senaryoları (Sözlük):
+- Belirli bir anahtarın değerini alıp sözlükten kaldırmak.
+- Anahtarın var olup olmadığını kontrol etmeden güvenli bir şekilde değer almak (varsayılan değer ile).
+- Veri işleme sırasında geçici olarak bir öğeyi almak ve kaldırmak.

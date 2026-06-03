@@ -1,0 +1,5 @@
+TERM: insert() metodu
+DEFINITION: Bir listenin belirli bir indeksine öğe eklemek için kullanılır. Mevcut öğeleri sağa kaydırır.
+
+TERM: insert() metodu parametreleri
+DEFINITION: `insert(index, element)` şeklinde kullanılır. `index`, öğenin ekleneceği konumu, `element` ise eklenecek öğeyi belirtir.

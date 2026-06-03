@@ -1,0 +1,50 @@
+TERM: remove() Metodu - Temel İşlev ve Kullanım
+DEFINITION: Python'da bir listenin belirli bir öğesini kaldırmak için kullanılır. Belirtilen değeri listede ilk bulduğu anda siler. Eğer değer listede yoksa `ValueError` hatası verir.
+
+Sözdizimi: `liste.remove(değer)`
+
+Kullanım Senaryosu: Listeden belirli bir içeriğe sahip ilk öğeyi silmek istediğinizde kullanılır.
+
+Örnek:
+```python
+renkler = ['kırmızı', 'mavi', 'yeşil', 'mavi']
+renkler.remove('mavi')
+print(renkler)  # Çıktı: ['kırmızı', 'yeşil', 'mavi']
+```
+
+TERM: remove() Metodu - Detaylar ve Alternatifler
+DEFINITION: `remove()` metodu, listede bulunan değerin yalnızca ilk eşleşmesini siler. Eğer listede aynı değerden birden fazla varsa, sadece ilk karşılaştığı kaldırılır. Bu metot, öğenin değerine göre silme işlemi yaparken; `pop()` metodu indekse göre, `del` ifadesi ise hem indekse hem de dilimlere göre silme işlemi yapar.
+
+Farklar:
+- `remove(değer)`: Değere göre ilk eşleşeni siler.
+- `pop(indeks)`: Belirtilen indeksteki öğeyi siler ve döndürür (varsayılan son öğedir).
+- `del liste[indeks]` veya `del liste[dilim]`: Belirtilen indeksteki veya dilimdeki öğeleri siler.
+
+Örnekler:
+1. Birden fazla aynı öğe varsa:
+```python
+sayılar = [1, 2, 3, 2, 4]
+sayılar.remove(2)
+print(sayılar)  # Çıktı: [1, 3, 2, 4]
+```
+2. Değer listede yoksa (`ValueError`):
+```python
+sayılar = [1, 2, 3]
+try:
+    sayılar.remove(5)
+except ValueError:
+    print('Değer listede bulunamadı!') # Çıktı: Değer listede bulunamadı!
+```
+3. `pop()` ile fark:
+```python
+liste = ['a', 'b', 'c']
+çıkarılan = liste.pop(1) # 'b'yi siler ve döndürür
+print(liste)      # Çıktı: ['a', 'c']
+print(çıkarılan)  # Çıktı: b
+```
+4. `del` ile fark:
+```python
+liste = ['a', 'b', 'c', 'd']
+del liste[1:3] # 'b' ve 'c'yi siler
+print(liste)   # Çıktı: ['a', 'd']
+```

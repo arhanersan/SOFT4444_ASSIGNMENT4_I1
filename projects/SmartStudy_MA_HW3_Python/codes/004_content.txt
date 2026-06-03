@@ -1,0 +1,16 @@
+QUESTION: Python'da bir listeye başka bir listenin tüm öğelerini eklemek için hangi metod kullanılır?
+A) append()
+B) insert()
+C) extend()
+D) add()
+ANSWER: C
+
+QUESTION: Aşağıdaki kod çalıştırıldığında 'liste1' nasıl görünür?
+liste1 = [1, 2, 3]
+liste2 = [4, 5]
+liste1.extend(liste2)
+A) [1, 2, 3, [4, 5]]
+B) [1, 2, 3, 4, 5]
+C) [1, 2, 3, 4, 5, [4, 5]]
+D) Hata verir
+ANSWER: B

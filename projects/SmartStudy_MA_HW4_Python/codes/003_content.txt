@@ -1,0 +1,5 @@
+TERIM: extend metodu
+TANIM: Bir listeye başka bir iterable'ın (örneğin başka bir liste, demet veya string) tüm elemanlarını eklemek için kullanılır. Orijinal listeyi değiştirir.
+
+TERIM: extend metodu ile append metodu arasındaki fark
+TANIM: append metodu tek bir elemanı listeye eklerken, extend metodu bir iterable'ın tüm elemanlarını tek tek listeye ekler.

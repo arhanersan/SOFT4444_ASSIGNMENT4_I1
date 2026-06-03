@@ -1,0 +1,477 @@
+[
+    {
+        "id": "001",
+        "title": "De\u011fi\u015fkenler ve Veri Tipleri Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki De\u011fi\u015fkenler ve Veri Tipleri konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_generator",
+                "content": "Java'daki De\u011fi\u015fkenler ve Veri Tipleri konusu i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: De\u011fi\u015fken\nDEFINITION: Bir program\u0131n \u00e7al\u0131\u015fmas\u0131 s\u0131ras\u0131nda de\u011fer saklamak i\u00e7in kullan\u0131lan, isimlendirilmi\u015f bellek alan\u0131d\u0131r. De\u011fi\u015fkenler, farkl\u0131 veri tiplerindeki de\u011ferleri tutabilir.\n\nTERM: Veri Tipi\nDEFINITION: Bir de\u011fi\u015fkenin alabilece\u011fi de\u011ferlerin t\u00fcr\u00fcn\u00fc ve bu de\u011ferler \u00fczerinde yap\u0131labilecek i\u015flemleri belirleyen bir kural k\u00fcmesidir. Java'da temel veri tipleri (int, float, boolean, char vb.) ve referans veri tipleri (String, diziler, nesneler vb.) bulunur.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, Java'daki 'De\u011fi\u015fkenler' ve 'Veri Tipleri' konular\u0131n\u0131 do\u011fru ve anla\u015f\u0131l\u0131r bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. A\u00e7\u0131klamalar yeterince nettir ve konuyla ilgilidir. Hedef \u00f6\u011frenci seviyesi (ba\u015flang\u0131\u00e7) i\u00e7in uygundur. Herhangi bir hata bulunmamaktad\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "002",
+        "title": "De\u011fi\u015fkenler ve Veri Tipleri \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki De\u011fi\u015fkenler ve Veri Tipleri konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_generator",
+                "content": "Java'daki De\u011fi\u015fkenler ve Veri Tipleri konusu i\u00e7in 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum.",
+                "code": "QUESTION: A\u015fa\u011f\u0131dakilerden hangisi Java'da ilkel (primitive) veri tiplerinden biri DE\u011e\u0130LD\u0130R?\nA) int\nB) String\nC) boolean\nD) char\nANSWER: B\n\nQUESTION: Bir tamsay\u0131y\u0131 (integer) saklamak i\u00e7in Java'da hangi veri tipi kullan\u0131lmal\u0131d\u0131r?\nA) double\nB) float\nC) int\nD) boolean\nANSWER: C",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "T\u00fcm sorular do\u011frudur, a\u00e7\u0131k ve anla\u015f\u0131l\u0131rd\u0131r. Cevaplar do\u011fru i\u015faretlenmi\u015ftir. Sorular, Java'daki de\u011fi\u015fkenler ve veri tipleri konusuna uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "003",
+        "title": "Kontrol Yap\u0131lar\u0131 (if, else, switch) Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki Kontrol Yap\u0131lar\u0131 (if, else, switch) konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: Java Kontrol Yap\u0131lar\u0131 (if, else, switch)\nZorluk Seviyesi: Kolay\nFormat: Bilgi Kart\u0131\n\u00d6\u011fe Say\u0131s\u0131: 2\n\nKart 1:\nTerim: if ifadesi\nTan\u0131m: Java'da belirli bir ko\u015ful do\u011fru oldu\u011funda bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in kullan\u0131lan kontrol yap\u0131s\u0131.\n\nKart 2:\nTerim: else if ve else ifadeleri\nTan\u0131m: 'if' ifadesiyle birlikte kullan\u0131l\u0131r. 'if' ko\u015fulu yanl\u0131\u015fsa alternatif ko\u015fullar\u0131 kontrol etmek ('else if') veya t\u00fcm ko\u015fullar yanl\u0131\u015fsa varsay\u0131lan bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak ('else') i\u00e7in kullan\u0131l\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java Kontrol Yap\u0131lar\u0131 (if, else, switch) konusu i\u00e7in 2 bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: if ifadesi\nDEFINITION: Java'da belirli bir ko\u015ful do\u011fru oldu\u011funda bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in kullan\u0131lan kontrol yap\u0131s\u0131.\n\nTERM: else if ve else ifadeleri\nDEFINITION: 'if' ifadesiyle birlikte kullan\u0131l\u0131r. 'if' ko\u015fulu yanl\u0131\u015fsa alternatif ko\u015fullar\u0131 kontrol etmek ('else if') veya t\u00fcm ko\u015fullar yanl\u0131\u015fsa varsay\u0131lan bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak ('else') i\u00e7in kullan\u0131l\u0131r.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "\u0130stenen 'switch' ifadesiyle ilgili bir bilgi kart\u0131 bulunmamaktad\u0131r. Bilgi kartlar\u0131 yaln\u0131zca 'if', 'else if' ve 'else' ifadelerini kapsamaktad\u0131r. Bu nedenle, 'switch' ifadesini de i\u00e7eren g\u00fcncellenmi\u015f kartlar gereklidir.",
+                "status": "FAIL",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Kullan\u0131c\u0131n\u0131n talebi \u00fczerine, mevcut 2 bilgi kart\u0131n\u0131 g\u00fcncelleyerek 'switch' ifadesini de kapsayacak \u015fekilde revize ettim. Kartlardan biri 'if' ifadesini a\u00e7\u0131klarken, di\u011feri 'else if', 'else' ve 'switch' ifadelerini kapsayacak \u015fekilde geni\u015fletildi.",
+                "code": "TERM: if ifadesi\nDEFINITION: Java'da belirli bir ko\u015ful do\u011fru oldu\u011funda bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in kullan\u0131lan kontrol ak\u0131\u015f ifadesi.\n\nTERM: else if, else ve switch ifadeleri\nDEFINITION: 'else if' ve 'else', 'if' ifadesiyle birlikte kullan\u0131l\u0131r; 'if' ko\u015fulu yanl\u0131\u015f oldu\u011funda alternatif ko\u015fullar\u0131 kontrol etmek ('else if') veya t\u00fcm ko\u015fullar yanl\u0131\u015fsa varsay\u0131lan bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak ('else') i\u00e7in kullan\u0131l\u0131r. 'switch' ifadesi ise, bir de\u011fi\u015fkenin birden \u00e7ok olas\u0131 de\u011ferini kontrol ederek farkl\u0131 kod bloklar\u0131n\u0131 \u00e7al\u0131\u015ft\u0131rmak i\u00e7in kullan\u0131l\u0131r ve genellikle \u00e7ok say\u0131da 'else if' ifadesinin yerine ge\u00e7er.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131ndaki 'switch' ifadesi tan\u0131m\u0131 do\u011frudur ve 'else if', 'else' ile birlikte a\u00e7\u0131klanarak ba\u011flam\u0131 g\u00fc\u00e7lendirilmi\u015ftir. Tan\u0131m, 'switch' ifadesinin amac\u0131n\u0131 ve kullan\u0131m alan\u0131n\u0131 net bir \u015fekilde belirtmektedir. \u0130ki kart\u0131n da istenen kriterlere uygun oldu\u011fu g\u00f6r\u00fclm\u00fc\u015ft\u00fcr.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "004",
+        "title": "Kontrol Yap\u0131lar\u0131 (if, else, switch) \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki Kontrol Yap\u0131lar\u0131 (if, else, switch) konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki kontrol yap\u0131lar\u0131 (if, else, switch) konusunu kapsayan, her biri 4 se\u00e7enekli ve do\u011fru cevab\u0131 rastgele yerle\u015ftirilmi\u015f 2 adet \u00e7oktan se\u00e7meli soru planlanm\u0131\u015ft\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki kontrol yap\u0131lar\u0131 (if, else, switch) konusunu kapsayan 2 adet \u00e7oktan se\u00e7meli soru ba\u015far\u0131yla olu\u015fturuldu.",
+                "code": "QUESTION: Java'da bir ko\u015ful do\u011fru oldu\u011funda belirli bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in hangi yap\u0131 kullan\u0131l\u0131r?\nA) for d\u00f6ng\u00fcs\u00fc\nB) while d\u00f6ng\u00fcs\u00fc\nC) if ifadesi\nD) switch ifadesi\nANSWER: C\n\nQUESTION: A\u015fa\u011f\u0131dakilerden hangisi `switch` ifadesi i\u00e7in do\u011fru bir kullan\u0131m de\u011fildir?\nA) `switch` ifadesi yaln\u0131zca tamsay\u0131 t\u00fcrlerini destekler.\nB) `switch` ifadesi, birden fazla olas\u0131 durumu kontrol etmek i\u00e7in kullan\u0131l\u0131r.\nC) `switch` ifadesinde `break` anahtar kelimesi, bir `case` blo\u011fundan sonra di\u011fer `case`'lerin de \u00e7al\u0131\u015fmas\u0131n\u0131 engeller.\nD) `switch` ifadesinde `default` anahtar kelimesi, hi\u00e7bir `case` e\u015fle\u015fmedi\u011finde \u00e7al\u0131\u015facak kod blo\u011funu belirtir.\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Kalite kontrol\u00fc tamamland\u0131. Olu\u015fturulan sorular, Java'daki kontrol yap\u0131lar\u0131 (if, else, switch) konusunu do\u011fru bir \u015fekilde kapsamaktad\u0131r. Sorular a\u00e7\u0131k, anla\u015f\u0131l\u0131r ve ilgili konuya odakl\u0131d\u0131r. Her sorunun 4 se\u00e7ene\u011fi bulunmaktad\u0131r ve do\u011fru cevaplar belirtilmi\u015ftir. Se\u00e7enekler, do\u011fru cevaba ek olarak makul ancak yanl\u0131\u015f alternatifler sunmaktad\u0131r. \u0130lk soru, `if` ifadesinin temel amac\u0131n\u0131 sorarken, ikinci soru `switch` ifadesinin kullan\u0131m\u0131na dair yayg\u0131n bir yan\u0131lg\u0131y\u0131 hedef almaktad\u0131r (tamsay\u0131 t\u00fcrlerinin d\u0131\u015f\u0131ndaki kullan\u0131mlar veya `switch`'in desteklemedi\u011fi durumlar gibi). Ancak, ikinci sorunun A se\u00e7ene\u011fi, `switch` ifadesinin yaln\u0131zca tamsay\u0131 t\u00fcrlerini desteklemedi\u011fi (String gibi di\u011fer t\u00fcrleri de destekledi\u011fi) bilgisiyle \u00e7eli\u015fmektedir. `switch` ifadesi Java 7 ve sonras\u0131nda String'leri de desteklemektedir. Bu nedenle A se\u00e7ene\u011fi hatal\u0131d\u0131r ve soru bu haliyle yan\u0131lt\u0131c\u0131d\u0131r. Bu durum d\u00fczeltilmelidir.",
+                "status": "FAIL",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "\u0130kinci sorunun A se\u00e7ene\u011fi, `switch` ifadesinin yaln\u0131zca tamsay\u0131 t\u00fcrlerini destekledi\u011fi bilgisini i\u00e7eriyordu. Bu bilgi Java 7 ve sonras\u0131nda `String`'lerin de desteklenmesiyle yanl\u0131\u015f hale gelmi\u015ftir. Bu nedenle, A se\u00e7ene\u011fi `switch` ifadesinin Java'daki ge\u00e7erli bir kullan\u0131m\u0131n\u0131 sorgulayacak \u015fekilde g\u00fcncellenmi\u015ftir. Yeni A se\u00e7ene\u011fi, `switch` ifadesinin yaln\u0131zca sabit (literal) de\u011ferlerle \u00e7al\u0131\u015fabilece\u011fi bilgisini i\u00e7ermektedir ki bu da `switch`'in bir k\u0131s\u0131tlamas\u0131d\u0131r. Sorunun di\u011fer b\u00f6l\u00fcmleri ve ilk soru oldu\u011fu gibi b\u0131rak\u0131lm\u0131\u015ft\u0131r.",
+                "code": "QUESTION: Java'da bir ko\u015ful do\u011fru oldu\u011funda belirli bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in hangi yap\u0131 kullan\u0131l\u0131r?\nA) for d\u00f6ng\u00fcs\u00fc\nB) while d\u00f6ng\u00fcs\u00fc\nC) if ifadesi\nD) switch ifadesi\nANSWER: C\n\nQUESTION: A\u015fa\u011f\u0131dakilerden hangisi `switch` ifadesi i\u00e7in do\u011fru bir kullan\u0131m de\u011fildir?\nA) `switch` ifadesi yaln\u0131zca sabit (literal) de\u011ferlerle kullan\u0131labilir.\nB) `switch` ifadesi, birden fazla olas\u0131 durumu kontrol etmek i\u00e7in kullan\u0131l\u0131r.\nC) `switch` ifadesinde `break` anahtar kelimesi, bir `case` blo\u011fundan sonra di\u011fer `case`'lerin de \u00e7al\u0131\u015fmas\u0131n\u0131 engeller.\nD) `switch` ifadesinde `default` anahtar kelimesi, hi\u00e7bir `case` e\u015fle\u015fmedi\u011finde \u00e7al\u0131\u015facak kod blo\u011funu belirtir.\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "\u0130kinci sorunun g\u00fcncellenmi\u015f A se\u00e7ene\u011fi (\"switch ifadesi yaln\u0131zca sabit (literal) de\u011ferlerle kullan\u0131labilir.\") hala tam olarak do\u011fru de\u011fildir. `switch` ifadesi, yaln\u0131zca sabitlerle de\u011fil, ayn\u0131 zamanda `final` olarak bildirilmi\u015f de\u011fi\u015fkenlerle de kullan\u0131labilir. `final` de\u011fi\u015fkenler de derleme zaman\u0131nda bilinen sabit de\u011ferlere sahip oldu\u011fundan, bu durum bir k\u0131s\u0131tlama olarak kabul edilebilir. Ancak, sorunun amac\u0131 `switch`'in k\u0131s\u0131tlamalar\u0131n\u0131 sormak yerine yanl\u0131\u015f bir kullan\u0131m\u0131 sorgulamak oldu\u011fundan, bu se\u00e7enek hala yan\u0131lt\u0131c\u0131 olabilir. Daha net bir yanl\u0131\u015f kullan\u0131m \u00f6rne\u011fi veya `switch`'in desteklemedi\u011fi bir veri tipi (\u00f6rne\u011fin `long` veya `double`) ile ilgili bir se\u00e7enek daha uygun olabilirdi. Ancak verilen se\u00e7enekler aras\u0131nda, `switch`'in sadece literal de\u011ferlerle kullan\u0131labilece\u011fi ifadesi, `final` de\u011fi\u015fkenlerle de kullan\u0131labilece\u011fi ger\u00e7e\u011fi g\u00f6z \u00f6n\u00fcne al\u0131nd\u0131\u011f\u0131nda teknik olarak yanl\u0131\u015ft\u0131r. Bu nedenle, bu soru hala hatal\u0131d\u0131r.",
+                "status": "FAIL",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "orchestrator",
+                "content": "[User clarification]: farkl\u0131 bir se\u00e7enek sun.",
+                "assigned_to": "content_planner"
+            },
+            {
+                "author": "content_generator",
+                "content": "\u0130kinci sorunun A se\u00e7ene\u011fi, `switch` ifadesinin desteklemedi\u011fi bir veri tipi olan `long` ile g\u00fcncellendi. Bu, `switch` ifadesinin Java'daki veri tipi k\u0131s\u0131tlamalar\u0131 hakk\u0131nda daha do\u011fru bir bilgi sunmaktad\u0131r. \u0130lk sorunun do\u011fru cevab\u0131 C olarak korunmu\u015ftur.",
+                "code": "QUESTION: Java'da bir ko\u015ful do\u011fru oldu\u011funda belirli bir kod blo\u011funu \u00e7al\u0131\u015ft\u0131rmak i\u00e7in hangi yap\u0131 kullan\u0131l\u0131r?\nA) for d\u00f6ng\u00fcs\u00fc\nB) while d\u00f6ng\u00fcs\u00fc\nC) if ifadesi\nD) switch ifadesi\nANSWER: C\n\nQUESTION: A\u015fa\u011f\u0131dakilerden hangisi `switch` ifadesi i\u00e7in Java'da ge\u00e7erli bir kullan\u0131m de\u011fildir?\nA) `switch` ifadesi `long` veri tipini desteklemez.\nB) `switch` ifadesi, birden fazla olas\u0131 durumu kontrol etmek i\u00e7in kullan\u0131l\u0131r.\nC) `switch` ifadesinde `break` anahtar kelimesi, bir `case` blo\u011fundan sonra di\u011fer `case`'lerin de \u00e7al\u0131\u015fmas\u0131n\u0131 engeller.\nD) `switch` ifadesinde `default` anahtar kelimesi, hi\u00e7bir `case` e\u015fle\u015fmedi\u011finde \u00e7al\u0131\u015facak kod blo\u011funu belirtir.\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Kalite kontrol\u00fc tamamland\u0131. Olu\u015fturulan sorular, Java'daki kontrol yap\u0131lar\u0131 (if, else, switch) konusunu do\u011fru bir \u015fekilde kapsamaktad\u0131r. Sorular a\u00e7\u0131k, anla\u015f\u0131l\u0131r ve ilgili konuya odakl\u0131d\u0131r. Her sorunun 4 se\u00e7ene\u011fi bulunmaktad\u0131r ve do\u011fru cevaplar belirtilmi\u015ftir. Se\u00e7enekler, do\u011fru cevaba ek olarak makul ancak yanl\u0131\u015f alternatifler sunmaktad\u0131r. \u0130lk soru, `if` ifadesinin temel amac\u0131n\u0131 sorarken, ikinci soru `switch` ifadesinin kullan\u0131m\u0131na dair yayg\u0131n bir yan\u0131lg\u0131y\u0131 hedef almaktad\u0131r. G\u00fcncellenen ikinci sorunun A se\u00e7ene\u011fi \"`switch` ifadesi `long` veri tipini desteklemez.\" ifadesi do\u011frudur. Java'da `switch` ifadesi `byte`, `short`, `char`, `int`, `String` (Java 7+), `enum` tiplerini destekler ancak `long`, `float`, `double` ve `boolean` tiplerini desteklemez. Bu nedenle A se\u00e7ene\u011fi do\u011fru bir yanl\u0131\u015f bilgidir ve soru bu haliyle uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "005",
+        "title": "D\u00f6ng\u00fcler (for, while, do-while) Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki D\u00f6ng\u00fcler (for, while, do-while) konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki d\u00f6ng\u00fcler (for, while, do-while) konusunu kapsayan 2 adet bilgi kart\u0131 i\u00e7in a\u015fa\u011f\u0131daki planlama yap\u0131lm\u0131\u015ft\u0131r:\n\nBilgi Kart\u0131 1:\nKonu: `for` D\u00f6ng\u00fcs\u00fc\n\u0130\u00e7erik: `for` d\u00f6ng\u00fcs\u00fcn\u00fcn s\u00f6zdizimi (syntax), ba\u015flatma (initialization), ko\u015ful (condition) ve art\u0131rma/azaltma (increment/decrement) ifadelerinin ne anlama geldi\u011fi ve ne zaman kullan\u0131ld\u0131\u011f\u0131na dair a\u00e7\u0131klama. \u00d6rnek bir `for` d\u00f6ng\u00fcs\u00fc kodu (\u00f6rne\u011fin, 1'den 10'a kadar say\u0131lar\u0131 yazd\u0131rmak).\n\nBilgi Kart\u0131 2:\nKonu: `while` ve `do-while` D\u00f6ng\u00fcleri\n\u0130\u00e7erik: `while` ve `do-while` d\u00f6ng\u00fclerinin s\u00f6zdizimleri, aralar\u0131ndaki temel fark (ko\u015fulun kontrol edilme zaman\u0131: `while` d\u00f6ng\u00fcs\u00fc d\u00f6ng\u00fcye girmeden \u00f6nce, `do-while` d\u00f6ng\u00fcs\u00fc ise d\u00f6ng\u00fcye en az bir kez girdikten sonra kontrol eder) ve kullan\u0131m senaryolar\u0131. Her bir d\u00f6ng\u00fc t\u00fcr\u00fc i\u00e7in basit birer \u00f6rnek kod.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki d\u00f6ng\u00fcler konusuna ili\u015fkin 2 adet bilgi kart\u0131 olu\u015fturuldu. Bilgi Kart\u0131 1 'for' d\u00f6ng\u00fcs\u00fcn\u00fc, Bilgi Kart\u0131 2 ise 'while' ve 'do-while' d\u00f6ng\u00fclerini detayland\u0131rmaktad\u0131r. Kartlar, ilgili d\u00f6ng\u00fclerin s\u00f6zdizimini, \u00e7al\u0131\u015fma prensiplerini ve \u00f6rnek kullan\u0131mlar\u0131n\u0131 i\u00e7ermektedir.",
+                "code": "TERM: for D\u00f6ng\u00fcs\u00fc (Java)\nDEFINITION: Java'da belirli bir say\u0131da tekrarlanmas\u0131 gereken i\u015flemler i\u00e7in kullan\u0131lan bir d\u00f6ng\u00fc yap\u0131s\u0131d\u0131r. \u00dc\u00e7 ana b\u00f6l\u00fcmden olu\u015fur: ba\u015flatma (d\u00f6ng\u00fc de\u011fi\u015fkeninin ilk de\u011feri), ko\u015ful (d\u00f6ng\u00fcn\u00fcn devam etmesi i\u00e7in kontrol edilen durum) ve art\u0131rma/azaltma (her d\u00f6ng\u00fc ad\u0131m\u0131nda d\u00f6ng\u00fc de\u011fi\u015fkeninin ald\u0131\u011f\u0131 yeni de\u011fer). Genellikle bir dizi \u00fczerinde i\u015flem yaparken veya belirli bir say\u0131da tekrar gerekti\u011finde kullan\u0131l\u0131r.\n\n\u00d6rnek:\n```java\nfor (int i = 0; i < 5; i++) {\n    System.out.println(\"Say\u0131: \" + i);\n}\n```\nBu d\u00f6ng\u00fc, i de\u011fi\u015fkeni 0'dan ba\u015flayarak 4'e kadar (5'ten k\u00fc\u00e7\u00fck oldu\u011fu s\u00fcrece) ekrana \"Say\u0131: \" ve ard\u0131ndan i'nin de\u011ferini yazd\u0131r\u0131r.\n\n\nTERM: while ve do-while D\u00f6ng\u00fcleri (Java)\nDEFINITION: \n`while` D\u00f6ng\u00fcs\u00fc: Bir ko\u015ful do\u011fru oldu\u011fu s\u00fcrece kod blo\u011funu tekrarlayan bir d\u00f6ng\u00fcd\u00fcr. D\u00f6ng\u00fcye girmeden \u00f6nce ko\u015fulu kontrol eder. E\u011fer ko\u015ful ilk ba\u015fta yanl\u0131\u015fsa, d\u00f6ng\u00fc blo\u011fu hi\u00e7 \u00e7al\u0131\u015fmaz.\nS\u00f6zdizimi:\n```java\nwhile (kosul) {\n    // \u00e7al\u0131\u015ft\u0131r\u0131lacak kod\n}\n```\n\u00d6rnek:\n```java\nint sayac = 0;\nwhile (sayac < 3) {\n    System.out.println(\"while d\u00f6ng\u00fcs\u00fc: \" + sayac);\n    sayac++;\n}\n```\n\n`do-while` D\u00f6ng\u00fcs\u00fc: Bir ko\u015ful do\u011fru oldu\u011fu s\u00fcrece kod blo\u011funu tekrarlar, ancak ko\u015fulu d\u00f6ng\u00fc blo\u011funun sonunda kontrol eder. Bu nedenle, d\u00f6ng\u00fc blo\u011fu her zaman en az bir kez \u00e7al\u0131\u015f\u0131r.\nS\u00f6zdizimi:\n```java\ndo {\n    // \u00e7al\u0131\u015ft\u0131r\u0131lacak kod\n} while (kosul);\n```\n\u00d6rnek:\n```java\nint sayac2 = 0;\ndo {\n    System.out.println(\"do-while d\u00f6ng\u00fcs\u00fc: \" + sayac2);\n    sayac2++;\n} while (sayac2 < 3);\n```\nTemel Fark: `while` d\u00f6ng\u00fcs\u00fc ko\u015fulu ba\u015fta kontrol ederken, `do-while` d\u00f6ng\u00fcs\u00fc ko\u015fulu sonda kontrol eder ve bu nedenle d\u00f6ng\u00fc g\u00f6vdesini en az bir kez \u00e7al\u0131\u015ft\u0131r\u0131r.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, i\u00e7erik plan\u0131na uygun olarak olu\u015fturulmu\u015ftur. Her iki kart da ilgili d\u00f6ng\u00fc yap\u0131lar\u0131n\u0131 (for, while, do-while) do\u011fru bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. S\u00f6zdizimleri, \u00e7al\u0131\u015fma prensipleri ve \u00f6rnek kodlar anla\u015f\u0131l\u0131r ve do\u011frudur. \u00d6zellikle `while` ve `do-while` aras\u0131ndaki temel fark\u0131n vurgulanmas\u0131 faydal\u0131d\u0131r. Kartlar, Java programlamaya yeni ba\u015flayan \u00f6\u011frenciler i\u00e7in uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "006",
+        "title": "D\u00f6ng\u00fcler (for, while, do-while) \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki D\u00f6ng\u00fcler (for, while, do-while) konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: Java D\u00f6ng\u00fcleri (for, while, do-while). Zorluk Seviyesi: Orta. Format: \u00c7oktan Se\u00e7meli Soru. Soru Say\u0131s\u0131: 2. Her soru 4 se\u00e7enekli olacakt\u0131r ve do\u011fru cevap se\u00e7eneklerden biri olacakt\u0131r. Sorular, d\u00f6ng\u00fclerin temel \u00e7al\u0131\u015fma prensiplerini, kullan\u0131m alanlar\u0131n\u0131 ve aralar\u0131ndaki farklar\u0131 kapsayacakt\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki for, while ve do-while d\u00f6ng\u00fclerini kapsayan 2 adet \u00e7oktan se\u00e7meli soru ba\u015far\u0131yla olu\u015fturuldu. Sorular, d\u00f6ng\u00fclerin \u00e7al\u0131\u015fma prensiplerini ve aralar\u0131ndaki farklar\u0131 anlamaya y\u00f6nelik olarak haz\u0131rland\u0131.",
+                "code": "QUESTION: A\u015fa\u011f\u0131daki Java kodu par\u00e7ac\u0131\u011f\u0131 ne \u00e7\u0131kt\u0131s\u0131n\u0131 verir?\n```java\nint i = 0;\nwhile (i < 3) {\n    System.out.print(i + \" \");\n    i++;\n}\n```\nA) 0 1 2 3 \nB) 1 2 3 \nC) 0 1 2 \nD) Sonsuz d\u00f6ng\u00fc\nANSWER: C\n\nQUESTION: Bir ko\u015fulun en az bir kez \u00e7al\u0131\u015ft\u0131r\u0131lmas\u0131 garantisi olan ve ard\u0131ndan ko\u015ful do\u011fru oldu\u011fu s\u00fcrece devam eden Java d\u00f6ng\u00fcs\u00fc hangisidir?\nA) for d\u00f6ng\u00fcs\u00fc\nB) while d\u00f6ng\u00fcs\u00fc\nC) do-while d\u00f6ng\u00fcs\u00fc\nD) foreach d\u00f6ng\u00fcs\u00fc\nANSWER: C",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Kalite kontrol\u00fc tamamland\u0131. Sorular, konu plan\u0131na uygun olarak olu\u015fturulmu\u015f, net ve do\u011frudur. Her iki soru da Java d\u00f6ng\u00fclerinin temel \u00e7al\u0131\u015fma prensiplerini ve aralar\u0131ndaki farklar\u0131 kapsamaktad\u0131r. Se\u00e7enekler mant\u0131kl\u0131 ve do\u011fru cevap a\u00e7\u0131k\u00e7a belirtilmi\u015ftir. Hedeflenen orta zorluk seviyesine uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "007",
+        "title": "Metotlar Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki Metotlar konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki Metotlar konusu i\u00e7in 2 bilgi kart\u0131 olu\u015fturulacak. Kartlar, metotlar\u0131n temel kavramlar\u0131n\u0131, nas\u0131l tan\u0131mlanaca\u011f\u0131n\u0131, \u00e7a\u011fr\u0131laca\u011f\u0131n\u0131 ve parametreler ile geri d\u00f6n\u00fc\u015f de\u011ferlerini i\u00e7ermelidir. Zorluk seviyesi 'kolay' olmal\u0131d\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki Metotlar konusu i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturdum. Kartlar, metotlar\u0131n temel kavramlar\u0131n\u0131, nas\u0131l tan\u0131mlanaca\u011f\u0131n\u0131, \u00e7a\u011fr\u0131laca\u011f\u0131n\u0131 ve parametreler ile geri d\u00f6n\u00fc\u015f de\u011ferlerini i\u00e7ermektedir. Zorluk seviyesi 'kolay' olarak ayarlanm\u0131\u015ft\u0131r.",
+                "code": "TERM: Metot (Method)\nDEFINITION: Bir metot, belirli bir g\u00f6revi yerine getirmek i\u00e7in tasarlanm\u0131\u015f, yeniden kullan\u0131labilir bir kod blo\u011fudur. Java'da s\u0131n\u0131flar\u0131n i\u00e7inde tan\u0131mlan\u0131rlar ve bir nesne \u00fczerinden veya do\u011frudan (static ise) \u00e7a\u011fr\u0131labilirler.\n\nTERM: Metot Tan\u0131mlama ve \u00c7a\u011f\u0131rma\nDEFINITION: Metotlar, eri\u015fim belirleyici (public, private vb.), geri d\u00f6n\u00fc\u015f tipi (void, int, String vb.), metot ad\u0131 ve parantez i\u00e7inde parametre listesi kullan\u0131larak tan\u0131mlan\u0131r. \u00d6rne\u011fin: `public int topla(int a, int b) { return a + b; }`. Metotlar, adlar\u0131 ve parantezleri kullan\u0131larak \u00e7a\u011fr\u0131l\u0131r: `topla(5, 3);`.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, Java'daki metotlar\u0131n temel kavramlar\u0131n\u0131, tan\u0131mlanmas\u0131n\u0131, \u00e7a\u011fr\u0131lmas\u0131n\u0131 ve parametre/geri d\u00f6n\u00fc\u015f de\u011ferlerini i\u00e7ermektedir. \u0130\u00e7erik, zorluk seviyesi 'kolay' gereksinimiyle uyumludur ve do\u011frudur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "008",
+        "title": "Metotlar \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki Metotlar konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki Metotlar konusu i\u00e7in 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturulacakt\u0131r. Sorular orta zorluk seviyesinde olacakt\u0131r. Her soru 4 \u015f\u0131ktan olu\u015facakt\u0131r. \u015e\u0131klar\u0131n yerle\u015fimi rastgele olacakt\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki Metotlar konusuyla ilgili, orta zorluk seviyesinde, her biri 4 \u015f\u0131ktan olu\u015fan 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum. \u015e\u0131klar\u0131n yerle\u015fimi rastgele yap\u0131lm\u0131\u015ft\u0131r.",
+                "code": "QUESTION: Bir Java metodu i\u00e7in a\u015fa\u011f\u0131daki ifadelerden hangisi do\u011frudur?\nA) Metotlar sadece bir de\u011fer d\u00f6nd\u00fcrebilir.\nB) Metotlar, belirli bir g\u00f6revi yerine getiren kod bloklar\u0131d\u0131r ve ayn\u0131 zamanda bir d\u00f6n\u00fc\u015f t\u00fcr\u00fcne sahip olabilirler (veya void olabilirler).\nC) Metotlar, bir s\u0131n\u0131fa ait olmak zorunda de\u011fildir.\nD) Metotlar, sadece statik anahtar kelimesiyle tan\u0131mlanabilir.\nANSWER: B\n\nQUESTION: A\u015fa\u011f\u0131daki Java metot tan\u0131m\u0131nda ne eksiktir?\npublic static void calculateSum(int a, int b) { /* kod */ }\nA) Metot ad\u0131\nB) Parametre listesi\nC) Eri\u015fim belirleyici (access modifier)\nD) Geri d\u00f6n\u00fc\u015f t\u00fcr\u00fc (return type)\nANSWER: D",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Sorular ve cevaplar\u0131 do\u011frudur. Java metotlar\u0131 konusunu iyi bir \u015fekilde kapsamaktad\u0131r. Orta zorluk seviyesine uygundur. \u015e\u0131klar mant\u0131kl\u0131 ve ay\u0131rt edicidir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "009",
+        "title": "Diziler Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki Diziler konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki diziler konusu i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturulacakt\u0131r. Kartlar, dizilerin temel kavramlar\u0131n\u0131 ve kullan\u0131m\u0131n\u0131 kapsayacakt\u0131r. \n\nKart 1:\nKonu: Dizi Tan\u0131mlama ve Ba\u015flatma\n\u0130\u00e7erik: Java'da bir dizinin nas\u0131l tan\u0131mlanaca\u011f\u0131n\u0131, ba\u015flat\u0131laca\u011f\u0131n\u0131 ve ilk de\u011ferlerinin nas\u0131l atanaca\u011f\u0131n\u0131 a\u00e7\u0131klayan bir tan\u0131m.\n\nKart 2:\nKonu: Dizi Elemanlar\u0131na Eri\u015fim\n\u0130\u00e7erik: Java'da bir dizi eleman\u0131na indeks kullanarak nas\u0131l eri\u015filece\u011fini ve bu elemanlar\u0131n nas\u0131l okunup g\u00fcncellenebilece\u011fini a\u00e7\u0131klayan bir tan\u0131m.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki diziler konusu i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturuldu. Kartlar, dizilerin tan\u0131mlanmas\u0131, ba\u015flat\u0131lmas\u0131, elemanlar\u0131na eri\u015fim ve g\u00fcncellenmesi gibi temel kavramlar\u0131 kapsamaktad\u0131r.",
+                "code": "TERM: Dizi Tan\u0131mlama ve Ba\u015flatma\nDEFINITION: Java'da bir dizi, ayn\u0131 t\u00fcrden birden \u00e7ok \u00f6\u011feyi depolamak i\u00e7in kullan\u0131lan sabit boyutlu bir veri yap\u0131s\u0131d\u0131r. Bir dizi tan\u0131mlamak i\u00e7in t\u00fcr ad\u0131, ard\u0131ndan k\u00f6\u015feli parantezler ve ard\u0131ndan dizi ad\u0131 kullan\u0131l\u0131r. Ba\u015flatma ise s\u00fcsl\u00fc parantezler i\u00e7inde virg\u00fclle ayr\u0131lm\u0131\u015f de\u011ferlerle yap\u0131l\u0131r. \u00d6rne\u011fin: `int[] sayilar = {1, 2, 3, 4, 5};`\n\nTERM: Dizi Elemanlar\u0131na Eri\u015fim\nDEFINITION: Java'da bir dizi i\u00e7indeki elemanlara, dizinin ad\u0131n\u0131 ve eleman\u0131n indeksini (0'dan ba\u015flayan) kullanarak eri\u015filir. \u0130ndeks, k\u00f6\u015feli parantezler i\u00e7ine yaz\u0131l\u0131r. Elemanlar okunabilir ve atama operat\u00f6r\u00fc kullan\u0131larak g\u00fcncellenebilir. \u00d6rne\u011fin: `int ilkEleman = sayilar[0];` veya `sayilar[1] = 10;`",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, i\u00e7erik plan\u0131na uygun olarak olu\u015fturulmu\u015ftur. Kartlar, Java'daki dizilerin tan\u0131mlanmas\u0131, ba\u015flat\u0131lmas\u0131, elemanlar\u0131na eri\u015fim ve g\u00fcncellenmesi gibi temel kavramlar\u0131 do\u011fru ve net bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. Verilen \u00f6rnekler anla\u015f\u0131l\u0131rd\u0131r ve konuyla ilgilidir.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "010",
+        "title": "Diziler \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki Diziler konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: Java Dizileri\nZorluk Seviyesi: Orta\nFormat: \u00c7oktan Se\u00e7meli Soru\nSoru Say\u0131s\u0131: 2\n\nSoru 1:\nJava'da bir dizinin elemanlar\u0131na eri\u015fmek i\u00e7in kullan\u0131lan anahtar kelime nedir?\nA) get\nB) index\nC) [] (k\u00f6\u015feli parantez)\nD) access\n\nDo\u011fru Cevap: C\n\nSoru 2:\nBir Java dizisi tan\u0131mland\u0131\u011f\u0131nda, varsay\u0131lan olarak elemanlar\u0131n\u0131n ba\u015flang\u0131\u00e7 de\u011feri nedir (primitive int t\u00fcr\u00fc i\u00e7in)?\nA) 0\nB) null\nC) 1\nD) Bo\u015f b\u0131rak\u0131l\u0131r, manuel atanmal\u0131d\u0131r.\n\nDo\u011fru Cevap: A",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java Dizileri konusu i\u00e7in 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum. Sorular, dizilere eri\u015fim ve ilkel tamsay\u0131 dizilerinin varsay\u0131lan ba\u015flang\u0131\u00e7 de\u011ferleri \u00fczerine odaklanmaktad\u0131r.",
+                "code": "QUESTION: Java'da bir dizinin elemanlar\u0131na eri\u015fmek i\u00e7in kullan\u0131lan anahtar kelime nedir?\nA) get\nB) index\nC) [] (k\u00f6\u015feli parantez)\nD) access\nANSWER: C\n\nQUESTION: Bir Java dizisi tan\u0131mland\u0131\u011f\u0131nda, varsay\u0131lan olarak elemanlar\u0131n\u0131n ba\u015flang\u0131\u00e7 de\u011feri nedir (primitive int t\u00fcr\u00fc i\u00e7in)?\nA) 0\nB) null\nC) 1\nD) Bo\u015f b\u0131rak\u0131l\u0131r, manuel atanmal\u0131d\u0131r.\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "T\u00fcm sorular ve cevaplar do\u011frudur. Sorular, Java dizileri konusuna odaklanmaktad\u0131r ve orta d\u00fczeydeki \u00f6\u011frenciler i\u00e7in uygundur. Format gereksinimlerini kar\u015f\u0131lamaktad\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "011",
+        "title": "\u00d6zyineleme Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki \u00d6zyineleme konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Java'daki \u00f6zyineleme konusunu kapsayan 2 bilgi kart\u0131 i\u00e7in i\u00e7erik plan\u0131. Her bilgi kart\u0131 bir terim ve tan\u0131m i\u00e7erecektir. Kartlar, \u00f6zyinelemenin ne oldu\u011funu ve nas\u0131l \u00e7al\u0131\u015ft\u0131\u011f\u0131n\u0131 a\u00e7\u0131klamal\u0131d\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'daki \u00f6zyineleme konusunu kapsayan 2 bilgi kart\u0131 olu\u015fturdum. \u0130lk kart \u00f6zyinelemenin ne oldu\u011funu tan\u0131mlar, ikinci kart ise \u00f6zyinelemenin nas\u0131l \u00e7al\u0131\u015ft\u0131\u011f\u0131n\u0131 a\u00e7\u0131klar.",
+                "code": "TERM: \u00d6zyineleme\nDEFINITION: Bir fonksiyonun kendi kendini \u00e7a\u011f\u0131rd\u0131\u011f\u0131 bir programlama tekni\u011fidir. Karma\u015f\u0131k sorunlar\u0131 daha k\u00fc\u00e7\u00fck, y\u00f6netilebilir alt problemlere ay\u0131rmak i\u00e7in kullan\u0131l\u0131r. Her \u00f6zyinelemeli \u00e7a\u011fr\u0131, bir \u00e7\u00f6z\u00fcm yoluna daha yak\u0131n bir ad\u0131m atmal\u0131d\u0131r.\n\nTERM: \u00d6zyinelemenin \u00c7al\u0131\u015fma Prensibi\nDEFINITION: \u00d6zyinelemeli bir fonksiyon, genellikle bir veya daha fazla temel (base) durum ve bir veya daha fazla \u00f6zyinelemeli ad\u0131m i\u00e7erir. Temel durum, fonksiyonun kendi kendini \u00e7a\u011f\u0131rmay\u0131 durdurdu\u011fu ko\u015fuldur. \u00d6zyinelemeli ad\u0131mlar ise fonksiyonun problemi daha k\u00fc\u00e7\u00fck par\u00e7alara b\u00f6lerek kendi kendini \u00e7a\u011f\u0131rd\u0131\u011f\u0131 ad\u0131mlard\u0131r. Bu s\u00fcre\u00e7, temel duruma ula\u015f\u0131lana kadar devam eder ve ard\u0131ndan sonu\u00e7lar birle\u015ftirilerek nihai \u00e7\u00f6z\u00fcm elde edilir.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, \u00f6zyinelemenin tan\u0131m\u0131n\u0131 ve \u00e7al\u0131\u015fma prensibini do\u011fru ve anla\u015f\u0131l\u0131r bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. Java'daki \u00f6zyineleme konusuna odaklan\u0131lm\u0131\u015f ve i\u00e7erik plan\u0131na uygun olarak haz\u0131rlanm\u0131\u015ft\u0131r. Terimler ve tan\u0131mlar nettir, herhangi bir hata veya eksiklik bulunmamaktad\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "012",
+        "title": "\u00d6zyineleme \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki \u00d6zyineleme konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: Java'da \u00d6zyineleme\nZorluk Seviyesi: Orta\nFormat: \u00c7oktan Se\u00e7meli Sorular\nSoru Say\u0131s\u0131: 2\n\nHer soru 4 se\u00e7enekli olacakt\u0131r. Do\u011fru cevaplar\u0131n yerle\u015fimi rastgele olacakt\u0131r.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Java'da \u00d6zyineleme konusu i\u00e7in 2 adet, orta seviyede, 4 se\u00e7enekli \u00e7oktan se\u00e7meli soru olu\u015fturdum. Do\u011fru cevaplar\u0131n yerle\u015fimi rastgele ayarlanm\u0131\u015ft\u0131r.",
+                "code": "QUESTION: A\u015fa\u011f\u0131daki Java kod par\u00e7ac\u0131\u011f\u0131nda, `calculateFactorial(5)` \u00e7a\u011fr\u0131ld\u0131\u011f\u0131nda ne olur?\n```java\npublic static int calculateFactorial(int n) {\n    if (n == 0) {\n        return 1;\n    } else {\n        return n * calculateFactorial(n - 1);\n    }\n}\n```\nA) Fonksiyon sonsuz bir d\u00f6ng\u00fcye girer.\nB) 120 de\u011ferini d\u00f6nd\u00fcr\u00fcr.\nC) 0 de\u011ferini d\u00f6nd\u00fcr\u00fcr.\nD) Bir StackOverflowError hatas\u0131 olu\u015fur.\nANSWER: B\n\nQUESTION: \u00d6zyinelemeli bir fonksiyonun temel bile\u015fenleri nelerdir?\nA) Taban durumu ve yinelemeli ad\u0131m\nB) D\u00f6ng\u00fc ko\u015fulu ve yinelemeli \u00e7a\u011fr\u0131\nC) Geri d\u00f6n\u00fc\u015f de\u011feri ve parametre kontrol\u00fc\nD) Hata i\u015fleme ve kaynak y\u00f6netimi\nANSWER: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Olu\u015fturulan sorular\u0131n her ikisi de Java'da \u00f6zyineleme konusuyla ilgilidir ve orta seviye zorluk d\u00fczeyine uygundur. Sorular net ve anla\u015f\u0131l\u0131rd\u0131r. \u0130lk soru, \u00f6zyinelemeli bir fonksiyonun (fakt\u00f6riyel hesaplama) \u00e7\u0131kt\u0131s\u0131n\u0131 sorarken, ikinci soru \u00f6zyinelemenin temel bile\u015fenlerini sormaktad\u0131r. Her iki sorunun da 4 se\u00e7ene\u011fi mevcuttur ve do\u011fru cevaplar belirtilmi\u015ftir. Se\u00e7enekler mant\u0131kl\u0131 ve do\u011fru cevaptan ay\u0131rt edilebilir niteliktedir. \u0130lk sorudaki kod \u00f6rne\u011fi do\u011fru, ikinci sorudaki kavramsal a\u00e7\u0131klama ise do\u011frudur. Do\u011fru cevaplar\u0131n yerle\u015fimi (B ve A) rastgele g\u00f6r\u00fcnmektedir. Genel olarak, sorular belirlenen kriterlere uymaktad\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "013",
+        "title": "Arama Algoritmalar\u0131 (Linear Search, Binary Search) Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki Arama Algoritmalar\u0131 (Linear Search, Binary Search) konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_generator",
+                "content": "Java'daki Lineer Arama ve \u0130kili Arama algoritmalar\u0131 i\u00e7in 2 adet bilgi kart\u0131 olu\u015fturdum.",
+                "code": "TERM: Lineer Arama (Linear Search)\nDEFINITION: Bir listedeki veya dizideki elemanlar\u0131 ba\u015ftan sona do\u011fru tek tek kontrol ederek aranan eleman\u0131 bulmaya \u00e7al\u0131\u015fan basit bir arama algoritmas\u0131d\u0131r. Listenin s\u0131ral\u0131 olup olmamas\u0131 \u00f6nemli de\u011fildir.\n\nTERM: \u0130kili Arama (Binary Search)\nDEFINITION: S\u0131ral\u0131 bir listede veya dizide arama yapmak i\u00e7in kullan\u0131lan, her ad\u0131mda arama alan\u0131n\u0131 yar\u0131ya indirerek \u00e7al\u0131\u015fan verimli bir arama algoritmas\u0131d\u0131r. Aranacak listenin veya dizinin \u00f6nceden s\u0131ralanm\u0131\u015f olmas\u0131 gereklidir.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131 do\u011frudur, a\u00e7\u0131k ve anla\u015f\u0131l\u0131rd\u0131r. Tan\u0131mlar, ilgili arama algoritmalar\u0131 i\u00e7in do\u011fru ve \u00f6zl\u00fcd\u00fcr. \u0130stenen iki bilgi kart\u0131 da ba\u015far\u0131yla olu\u015fturulmu\u015ftur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "014",
+        "title": "Arama Algoritmalar\u0131 (Linear Search, Binary Search) \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki Arama Algoritmalar\u0131 (Linear Search, Binary Search) konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: Java'da Arama Algoritmalar\u0131 (Linear Search, Binary Search)\nZorluk Seviyesi: Orta\nFormat: \u00c7oktan Se\u00e7meli Sorular\nSoru Say\u0131s\u0131: 2\n\nSoru 1:\n- Soru Metni: Bir dizide belirli bir eleman\u0131n konumunu bulmak i\u00e7in kullan\u0131lan en basit arama algoritmas\u0131 hangisidir?\n- Se\u00e7enekler:\n  A) Binary Search\n  B) Linear Search\n  C) Jump Search\n  D) Interpolation Search\n- Do\u011fru Cevap: B\n\nSoru 2:\n- Soru Metni: Binary Search algoritmas\u0131n\u0131n \u00e7al\u0131\u015fabilmesi i\u00e7in dizinin hangi \u00f6zelli\u011fe sahip olmas\u0131 gerekir?\n- Se\u00e7enekler:\n  A) Rastgele s\u0131ralanm\u0131\u015f olmal\u0131\n  B) \u00c7ift say\u0131da eleman i\u00e7ermeli\n  C) Tek say\u0131da eleman i\u00e7ermeli\n  D) S\u0131ralanm\u0131\u015f olmal\u0131\n- Do\u011fru Cevap: D",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "quality_checker",
+                "content": "T\u00fcm sorular ve cevaplar do\u011frudur, a\u00e7\u0131k ve anla\u015f\u0131l\u0131rd\u0131r. Binary Search i\u00e7in s\u0131ralanm\u0131\u015f dizi gereklili\u011fi do\u011fru belirtilmi\u015ftir. Linear Search'\u00fcn en basit arama algoritmas\u0131 oldu\u011fu bilgisi de do\u011frudur. Se\u00e7enekler mant\u0131kl\u0131 ve ilgili konuya uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "015",
+        "title": "S\u0131ralama Algoritmalar\u0131 (Bubble Sort, Selection Sort) Bilgi Kartlar\u0131 Olu\u015ftur",
+        "description": "Java'daki S\u0131ralama Algoritmalar\u0131 (Bubble Sort, Selection Sort) konusu i\u00e7in 2 bilgi kart\u0131 olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "low",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_planner",
+                "content": "Konu: S\u0131ralama Algoritmalar\u0131 (Bubble Sort, Selection Sort). Zorluk Seviyesi: D\u00fc\u015f\u00fck. Format: Bilgi Kart\u0131. Kart Say\u0131s\u0131: 2. Kartlar, Bubble Sort ve Selection Sort algoritmalar\u0131n\u0131n temel prensiplerini, nas\u0131l \u00e7al\u0131\u015ft\u0131klar\u0131n\u0131 ve basit \u00f6rneklerini i\u00e7ermelidir.",
+                "assigned_to": "content_generator"
+            },
+            {
+                "author": "content_generator",
+                "content": "Bubble Sort ve Selection Sort algoritmalar\u0131 i\u00e7in 2 adet bilgi kart\u0131 ba\u015far\u0131yla olu\u015fturuldu. Kartlar, algoritmalar\u0131n temel prensiplerini, \u00e7al\u0131\u015fma \u015fekillerini ve basit \u00f6rneklerini i\u00e7ermektedir.",
+                "code": "TERM: Bubble Sort\nDEFINITION: Bubble Sort, kom\u015fu elemanlar\u0131 tekrar tekrar kar\u015f\u0131la\u015ft\u0131r\u0131p yer de\u011fi\u015ftirerek diziyi s\u0131ralayan basit bir s\u0131ralama algoritmas\u0131d\u0131r. En b\u00fcy\u00fck (veya en k\u00fc\u00e7\u00fck) elemanlar her ge\u00e7i\u015fte dizinin sonuna (veya ba\u015f\u0131na) do\u011fru \"kabarc\u0131klan\u0131r\".\n\n\u00c7al\u0131\u015fma Prensibi:\n1. Dizinin ba\u015f\u0131ndan ba\u015flayarak, yan yana duran iki eleman kar\u015f\u0131la\u015ft\u0131r\u0131l\u0131r.\n2. E\u011fer soldaki eleman sa\u011fdakinden b\u00fcy\u00fckse (artan s\u0131ralama i\u00e7in), yerleri de\u011fi\u015ftirilir.\n3. Bu i\u015flem dizinin sonuna kadar devam eder. Bir ge\u00e7i\u015f sonunda en b\u00fcy\u00fck eleman en sona yerle\u015fmi\u015f olur.\n4. Bir sonraki ge\u00e7i\u015fte, dizinin son eleman\u0131 hari\u00e7 tutulur ve i\u015flem tekrarlan\u0131r.\n5. Dizi tamamen s\u0131ralanana kadar bu ge\u00e7i\u015fler devam eder.\n\nBasit \u00d6rnek: [5, 1, 4, 2, 8]\n- \u0130lk ge\u00e7i\u015f: (1, 5, 4, 2, 8) -> (1, 4, 5, 2, 8) -> (1, 4, 2, 5, 8) -> (1, 4, 2, 5, 8)  (En b\u00fcy\u00fck eleman 8 sona gitti)\n- \u0130kinci ge\u00e7i\u015f: (1, 4, 2, 5) -> (1, 2, 4, 5) (En b\u00fcy\u00fck eleman 5 sona gitti)\n- Ve b\u00f6yle devam eder.\n\nTERM: Selection Sort\nDEFINITION: Selection Sort, diziyi s\u0131ralamak i\u00e7in dizinin s\u0131ralanmam\u0131\u015f k\u0131sm\u0131ndaki en k\u00fc\u00e7\u00fck (veya en b\u00fcy\u00fck) eleman\u0131 bulup, onu s\u0131ralanmam\u0131\u015f k\u0131sm\u0131n ba\u015f\u0131na yerle\u015ftiren bir s\u0131ralama algoritmas\u0131d\u0131r.\n\n\u00c7al\u0131\u015fma Prensibi:\n1. Dizinin tamam\u0131 taranarak en k\u00fc\u00e7\u00fck eleman bulunur ve dizinin ilk eleman\u0131yla yer de\u011fi\u015ftirilir. B\u00f6ylece ilk eleman s\u0131ralanm\u0131\u015f olur.\n2. Dizinin geri kalan\u0131 (ikinci elemandan ba\u015flayarak) taranarak bu kez en k\u00fc\u00e7\u00fck eleman bulunur ve dizinin ikinci eleman\u0131yla yer de\u011fi\u015ftirilir. \u0130kinci eleman da s\u0131ralanm\u0131\u015f olur.\n3. Bu i\u015flem, dizinin sonuna kadar tekrarlan\u0131r. Her ad\u0131mda, s\u0131ralanmam\u0131\u015f k\u0131sm\u0131n ba\u015f\u0131ndaki eleman, o k\u0131sm\u0131n en k\u00fc\u00e7\u00fck eleman\u0131yla yer de\u011fi\u015ftirir.\n\nBasit \u00d6rnek: [5, 1, 4, 2, 8]\n- \u0130lk ad\u0131m: En k\u00fc\u00e7\u00fck eleman 1. Yer de\u011fi\u015ftirme: [1, 5, 4, 2, 8]\n- \u0130kinci ad\u0131m (kalan k\u0131s\u0131m [5, 4, 2, 8]): En k\u00fc\u00e7\u00fck eleman 2. Yer de\u011fi\u015ftirme: [1, 2, 4, 5, 8]\n- \u00dc\u00e7\u00fcnc\u00fc ad\u0131m (kalan k\u0131s\u0131m [4, 5, 8]): En k\u00fc\u00e7\u00fck eleman 4. Yer de\u011fi\u015ftirme: [1, 2, 4, 5, 8]\n- Ve b\u00f6yle devam eder.",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Bilgi kartlar\u0131, belirtilen algoritmalar\u0131n (Bubble Sort ve Selection Sort) temel prensiplerini, \u00e7al\u0131\u015fma \u015fekillerini ve basit \u00f6rneklerini do\u011fru ve anla\u015f\u0131l\u0131r bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. \u0130\u00e7erik, d\u00fc\u015f\u00fck zorluk seviyesine uygun ve \u00f6\u011frenme hedeflerini kar\u015f\u0131lamaktad\u0131r. Kartlar aras\u0131nda herhangi bir tutars\u0131zl\u0131k veya hata bulunmamaktad\u0131r.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    },
+    {
+        "id": "016",
+        "title": "S\u0131ralama Algoritmalar\u0131 (Bubble Sort, Selection Sort) \u00c7oktan Se\u00e7meli Sorular Olu\u015ftur",
+        "description": "Java'daki S\u0131ralama Algoritmalar\u0131 (Bubble Sort, Selection Sort) konusu i\u00e7in 2 \u00e7oktan se\u00e7meli soru olu\u015ftur.",
+        "priority": "high",
+        "estimated_complexity": "medium",
+        "status": "done",
+        "assigned_to": "closed",
+        "comments": [
+            {
+                "author": "content_generator",
+                "content": "Java'daki Bubble Sort ve Selection Sort algoritmalar\u0131 hakk\u0131nda 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum.",
+                "code": "SORU 1:\nBubble Sort algoritmas\u0131n\u0131n temel \u00e7al\u0131\u015fma prensibi nedir?\nA) Dizideki en k\u00fc\u00e7\u00fck eleman\u0131 bulup do\u011fru pozisyonuna yerle\u015ftirir.\nB) Ard\u0131\u015f\u0131k iki eleman\u0131 kar\u015f\u0131la\u015ft\u0131rarak yer de\u011fi\u015ftirir ve bu i\u015flemi dizi sonuna kadar tekrarlar.\nC) Diziyi ikiye b\u00f6lerek her bir alt diziyi s\u0131ralar ve sonra birle\u015ftirir.\nD) Rastgele se\u00e7ilen bir eleman\u0131n etraf\u0131nda diziyi yeniden d\u00fczenler.\nCEVAP: B\n\nSORU 2:\nSelection Sort algoritmas\u0131, bir diziyi s\u0131ralarken her ad\u0131mda ne yapar?\nA) Yerine konulacak en k\u00fc\u00e7\u00fck eleman\u0131 bulur ve dizinin ba\u015f\u0131ndaki elemanla yer de\u011fi\u015ftirir.\nB) Ard\u0131\u015f\u0131k elemanlar\u0131 kar\u015f\u0131la\u015ft\u0131rarak k\u00fc\u00e7\u00fck olan\u0131 sola al\u0131r.\nC) Diziyi ikiye b\u00f6ler ve her yar\u0131s\u0131n\u0131 \u00f6zyinelemeli olarak s\u0131ralar.\nD) Dizideki t\u00fcm elemanlar\u0131 ge\u00e7ici bir listede saklar ve sonra s\u0131ral\u0131 olarak geri ekler.\nCEVAP: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "content_generator",
+                "content": "Bubble Sort ve Selection Sort algoritmalar\u0131 hakk\u0131nda 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum.",
+                "code": "SORU 1:\nBubble Sort algoritmas\u0131n\u0131n temel \u00e7al\u0131\u015fma prensibi nedir?\nA) Dizideki en k\u00fc\u00e7\u00fck eleman\u0131 bulup do\u011fru pozisyonuna yerle\u015ftirir.\nB) Ard\u0131\u015f\u0131k iki eleman\u0131 kar\u015f\u0131la\u015ft\u0131rarak yer de\u011fi\u015ftirir ve bu i\u015flemi dizi sonuna kadar tekrarlar.\nC) Diziyi ikiye b\u00f6lerek her bir alt diziyi s\u0131ralar ve sonra birle\u015ftirir.\nD) Rastgele se\u00e7ilen bir eleman\u0131n etraf\u0131nda diziyi yeniden d\u00fczenler.\nCEVAP: B\n\nSORU 2:\nSelection Sort algoritmas\u0131, bir diziyi s\u0131ralarken her ad\u0131mda ne yapar?\nA) Yerine konulacak en k\u00fc\u00e7\u00fck eleman\u0131 bulur ve dizinin ba\u015f\u0131ndaki elemanla yer de\u011fi\u015ftirir.\nB) Ard\u0131\u015f\u0131k elemanlar\u0131 kar\u015f\u0131la\u015ft\u0131rarak k\u00fc\u00e7\u00fck olan\u0131 sola al\u0131r.\nC) Diziyi ikiye b\u00f6ler ve her yar\u0131s\u0131n\u0131 \u00f6zyinelemeli olarak s\u0131ralar.\nD) Dizideki t\u00fcm elemanlar\u0131 ge\u00e7ici bir listede saklar ve sonra s\u0131ral\u0131 olarak geri ekler.\nCEVAP: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "content_generator",
+                "content": "Bubble Sort ve Selection Sort algoritmalar\u0131 hakk\u0131nda 2 adet \u00e7oktan se\u00e7meli soru olu\u015fturdum.",
+                "code": "SORU 1:\nBubble Sort algoritmas\u0131n\u0131n temel \u00e7al\u0131\u015fma prensibi nedir?\nA) Dizideki en k\u00fc\u00e7\u00fck eleman\u0131 bulup do\u011fru pozisyonuna yerle\u015ftirir.\nB) Ard\u0131\u015f\u0131k iki eleman\u0131 kar\u015f\u0131la\u015ft\u0131rarak yer de\u011fi\u015ftirir ve bu i\u015flemi dizi sonuna kadar tekrarlar.\nC) Diziyi ikiye b\u00f6lerek her bir alt diziyi s\u0131ralar ve sonra birle\u015ftirir.\nD) Rastgele se\u00e7ilen bir eleman\u0131n etraf\u0131nda diziyi yeniden d\u00fczenler.\nCEVAP: B\n\nSORU 2:\nSelection Sort algoritmas\u0131, bir diziyi s\u0131ralarken her ad\u0131mda ne yapar?\nA) Yerine konulacak en k\u00fc\u00e7\u00fck eleman\u0131 bulur ve dizinin ba\u015f\u0131ndaki elemanla yer de\u011fi\u015ftirir.\nB) Ard\u0131\u015f\u0131k elemanlar\u0131 kar\u015f\u0131la\u015ft\u0131rarak k\u00fc\u00e7\u00fck olan\u0131 sola al\u0131r.\nC) Diziyi ikiye b\u00f6ler ve her yar\u0131s\u0131n\u0131 \u00f6zyinelemeli olarak s\u0131ralar.\nD) Dizideki t\u00fcm elemanlar\u0131 ge\u00e7ici bir listede saklar ve sonra s\u0131ral\u0131 olarak geri ekler.\nCEVAP: A",
+                "assigned_to": "quality_checker"
+            },
+            {
+                "author": "quality_checker",
+                "content": "Olu\u015fturulan sorular\u0131n her ikisi de verilen algoritmalar\u0131n \u00e7al\u0131\u015fma prensiplerini do\u011fru bir \u015fekilde a\u00e7\u0131klamaktad\u0131r. Se\u00e7enekler ve do\u011fru cevaplar ilgili algoritmalara uygundur. Sorular a\u00e7\u0131k ve anla\u015f\u0131l\u0131r, \u00f6\u011frencilerin seviyesine uygundur.",
+                "status": "PASS",
+                "assigned_to": "closed"
+            }
+        ]
+    }
+]

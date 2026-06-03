@@ -1,0 +1,14 @@
+QUESTION: Python'da bir listeye öğe eklemek için kullanılan 'append' metodu ne işe yarar?
+A) Listenin başına bir öğe ekler.
+B) Listenin sonuna bir öğe ekler.
+C) Listedeki belirli bir öğeyi kaldırır.
+D) Listeyi ters çevirir.
+ANSWER: B
+
+QUESTION: Aşağıdaki kod parçasında 'my_list.append(5)' satırı çalıştırıldıktan sonra 'my_list' nasıl görünür?
+my_list = [1, 2, 3, 4]
+A) [1, 2, 3, 4, 5]
+B) [5, 1, 2, 3, 4]
+C) [1, 2, 3, 4]
+D) [1, 2, 3, 4, 4]
+ANSWER: A

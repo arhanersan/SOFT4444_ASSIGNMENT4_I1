@@ -1,0 +1,45 @@
+{
+  "project_name": "SmartStudy_MA_HW3_Java",
+  "latency": {
+    "total_seconds": 148.68,
+    "minutes": 2.48
+  },
+  "coverage": {
+    "percentage": 0.0,
+    "produced_items": 9,
+    "requested_items": 0
+  },
+  "api_usage": {
+    "total_calls": 87,
+    "prompt_tokens": 131877,
+    "completion_tokens": 13388,
+    "total_tokens": 145265,
+    "estimated_cost_usd": 0.2905
+  },
+  "errors_and_retries": {
+    "retry_attempts": 0,
+    "error_rate_percent": 0.0,
+    "api_errors": 0
+  },
+  "quality_checks": {
+    "rejection_count": 2,
+    "revision_cycles": 2
+  },
+  "user_interactions": {
+    "interventions": 1
+  },
+  "tasks": {
+    "total_processed": 12,
+    "passed": 12,
+    "blocked": 0,
+    "pass_rate_percent": 100.0
+  },
+  "agent_calls": {
+    "orchestrator": 0,
+    "topic_agent": 0,
+    "content_planner": 0,
+    "content_generator": 0,
+    "quality_checker": 0
+  },
+  "error_details": []
+}

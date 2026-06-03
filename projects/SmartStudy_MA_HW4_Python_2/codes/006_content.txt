@@ -1,0 +1,14 @@
+QUESTION: Python'da bir listeye belirli bir indekse eleman eklemek için hangi metot kullanılır?
+A) append()
+B) extend()
+C) insert()
+D) add()
+ANSWER: C
+
+QUESTION: Aşağıdaki kod parçacığında, `my_list.insert(1, 'yeni')` komutu çalıştırıldıktan sonra `my_list`'in son hali ne olur?
+`my_list = ['a', 'b', 'c']`
+A) ['yeni', 'a', 'b', 'c']
+B) ['a', 'b', 'c', 'yeni']
+C) ['a', 'yeni', 'b', 'c']
+D) ['yeni', 'a', 'b', 'c', 'yeni']
+ANSWER: C

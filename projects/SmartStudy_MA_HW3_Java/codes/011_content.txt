@@ -1,0 +1,19 @@
+Kart 1:
+TERIM: Sınıf
+TANIM: Bir nesne için bir şablon veya plan görevi gören bir yapıdır. Nesnelerin özelliklerini (değişkenler) ve davranışlarını (metotlar) tanımlar.
+
+TERIM: Nesne
+TANIM: Bir sınıftan türetilmiş somut bir örnektir. Sınıfta tanımlanan özelliklere ve davranışlara sahiptir.
+
+İLİŞKİ: Sınıf, nesnelerin nasıl oluşturulacağını tanımlayan bir kalıptır; nesneler ise bu kalıptan yaratılan gerçek varlıklardır. Tek bir sınıf, birden çok nesne oluşturmak için kullanılabilir.
+
+
+Kart 2:
+TERIM: Kapsülleme
+TANIM: Verileri (değişkenler) ve bu veriler üzerinde çalışan yöntemleri (metotlar) tek bir birimde (sınıf) bir araya getirme prensibidir. Genellikle verilerin doğrudan erişimini engelleyerek (private) ve kontrollü erişim sağlayan metotlar (getter/setter) kullanarak veri bütünlüğünü korur.
+
+TERIM: Miras Alma
+TANIM: Bir sınıfın (alt sınıf veya türetilmiş sınıf), başka bir sınıfın (üst sınıf veya temel sınıf) özelliklerini ve davranışlarını devralmasına olanak tanır. Kod tekrarını azaltır ve hiyerarşik ilişkiler kurar.
+
+TERIM: Polimorfizm
+TANIM: "Çok biçimlilik" anlamına gelir. Farklı sınıflardan gelen nesnelerin, aynı metot çağrısına farklı şekillerde yanıt verebilmesini sağlar. Bu, kodun daha esnek ve genişletilebilir olmasını sağlar.

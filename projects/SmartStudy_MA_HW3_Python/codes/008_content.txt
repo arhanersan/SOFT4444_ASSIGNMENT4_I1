@@ -1,0 +1,13 @@
+QUESTION: Python'da bir listenin ilk öğesini kaldırmak için `remove()` metodu nasıl kullanılır?
+A) `liste.remove(değer)`
+B) `liste.pop(indeks)`
+C) `del liste[indeks]`
+D) `liste.clear()`
+ANSWER: A
+
+QUESTION: `remove()` metodu bir listede bulunmayan bir değeri kaldırmaya çalışırsa ne olur?
+A) Hata vermez, sessizce işlemi atlar.
+B) Listenin sonuna varsayılan bir değer ekler.
+C) `ValueError` hatası verir.
+D) Programı kapatır.
+ANSWER: C

@@ -1,0 +1,5 @@
+TERM: insert() metodu
+DEFINITION: Bir listeye belirli bir indekse öğe eklemek için kullanılır. İlk argüman eklenecek öğenin indeksini, ikinci argüman ise eklenecek öğeyi belirtir.
+
+TERM: insert() metodu kullanımı
+DEFINITION: insert(index, element) şeklinde kullanılır. Örneğin, my_list.insert(1, 'elma') komutu, 'elma' öğesini my_list'in 1. indeksine ekler.

@@ -1,0 +1,5 @@
+TERM: Lineer Arama (Linear Search)
+DEFINITION: Bir listedeki veya dizideki elemanları baştan sona doğru tek tek kontrol ederek aranan elemanı bulmaya çalışan basit bir arama algoritmasıdır. Listenin sıralı olup olmaması önemli değildir.
+
+TERM: İkili Arama (Binary Search)
+DEFINITION: Sıralı bir listede veya dizide arama yapmak için kullanılan, her adımda arama alanını yarıya indirerek çalışan verimli bir arama algoritmasıdır. Aranacak listenin veya dizinin önceden sıralanmış olması gereklidir.

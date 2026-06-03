@@ -1,0 +1,5 @@
+TERM: extend metodu
+DEFINITION: Bir listenin sonuna başka bir iterable (liste, demet, vb.) içindeki tüm öğeleri eklemek için kullanılan Python list metodudur.
+
+TERM: extend metodu kullanımı
+DEFINITION: `liste1.extend(liste2)` şeklinde kullanılır. Bu işlem, `liste2`'nin öğelerini `liste1`'in sonuna ekler ve `liste1`'i doğrudan değiştirir.

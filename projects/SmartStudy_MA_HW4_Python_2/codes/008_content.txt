@@ -1,0 +1,13 @@
+QUESTION: Bir Python listesinden belirli bir değeri kaldırmak için `remove()` metodu kullanılır. Aşağıdaki kod parçacığında `my_list = [10, 20, 30, 20, 40]` ve ardından `my_list.remove(20)` komutu çalıştırılırsa, `my_list`'in son hali ne olur?
+A) [10, 30, 20, 40]
+B) [10, 20, 30, 40]
+C) [10, 20, 20, 40]
+D) [10, 30, 40]
+ANSWER: A
+
+QUESTION: `remove()` metodu bir listede birden fazla kez bulunan bir değeri kaldırmak istediğinde ne yapar?
+A) Değerin listedeki tüm örneklerini kaldırır.
+B) Değerin ilk karşılaştığı örneğini kaldırır ve işlemi sonlandırır.
+C) Değer bulunamazsa bir hata (ValueError) fırlatır.
+D) Değerin son karşılaştığı örneğini kaldırır.
+ANSWER: B

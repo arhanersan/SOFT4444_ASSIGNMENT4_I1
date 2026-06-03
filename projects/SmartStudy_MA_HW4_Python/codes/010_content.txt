@@ -1,0 +1,18 @@
+QUESTION: Python'da bir listenin son elemanını kaldırmak ve bu elemanı döndürmek için hangi metot kullanılır?
+A) append()
+B) remove()
+C) pop()
+D) del
+ANSWER: C
+
+QUESTION: Aşağıdaki Python kod parçacığında `my_list.pop(1)` çalıştırıldıktan sonra `my_list` ve `removed_element` değişkenlerinin değerleri ne olur?
+
+```python
+my_list = [10, 20, 30, 40]
+removed_element = my_list.pop(1)
+```
+A) `my_list` = `[10, 30, 40]`, `removed_element` = `20`
+B) `my_list` = `[10, 20, 30, 40]`, `removed_element` = `20`
+C) `my_list` = `[10, 20, 40]`, `removed_element` = `30`
+D) `my_list` = `[10, 30, 40]`, `removed_element` = `10`
+ANSWER: A

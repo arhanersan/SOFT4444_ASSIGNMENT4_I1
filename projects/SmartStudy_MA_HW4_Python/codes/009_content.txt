@@ -1,0 +1,5 @@
+TERM: pop() metodu
+DEFINITION: Bir listeden belirtilen indeksteki elemanı kaldırır ve bu elemanı döndürür. Eğer indeks belirtilmezse, listenin son elemanını kaldırır ve döndürür.
+
+TERM: pop() metodu - İndeks Kullanımı
+DEFINITION: pop(index) şeklinde kullanıldığında, listenin 'index' pozisyonundaki elemanı listeden çıkarır ve geri döndürür. Eğer verilen indeks listede yoksa, IndexError hatası verir.

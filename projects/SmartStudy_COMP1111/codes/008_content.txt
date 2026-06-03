@@ -1,0 +1,14 @@
+QUESTION: Bir Java metodu için aşağıdaki ifadelerden hangisi doğrudur?
+A) Metotlar sadece bir değer döndürebilir.
+B) Metotlar, belirli bir görevi yerine getiren kod bloklarıdır ve aynı zamanda bir dönüş türüne sahip olabilirler (veya void olabilirler).
+C) Metotlar, bir sınıfa ait olmak zorunda değildir.
+D) Metotlar, sadece statik anahtar kelimesiyle tanımlanabilir.
+ANSWER: B
+
+QUESTION: Aşağıdaki Java metot tanımında ne eksiktir?
+public static void calculateSum(int a, int b) { /* kod */ }
+A) Metot adı
+B) Parametre listesi
+C) Erişim belirleyici (access modifier)
+D) Geri dönüş türü (return type)
+ANSWER: D

@@ -1,0 +1,13 @@
+QUESTION: Java'da bir dizinin elemanlarına erişmek için kullanılan anahtar kelime nedir?
+A) get
+B) index
+C) [] (köşeli parantez)
+D) access
+ANSWER: C
+
+QUESTION: Bir Java dizisi tanımlandığında, varsayılan olarak elemanlarının başlangıç değeri nedir (primitive int türü için)?
+A) 0
+B) null
+C) 1
+D) Boş bırakılır, manuel atanmalıdır.
+ANSWER: A

@@ -1,0 +1,16 @@
+QUESTION: Python'da bir listenin belirli bir öğesini kaldırmak için hangi metot kullanılır?
+A) pop()
+B) remove()
+C) delete()
+D) clear()
+ANSWER: B
+
+QUESTION: Aşağıdaki kod parçacığında `my_list.remove(2)` işlemi sonrasında `my_list` ne olur?
+```python
+my_list = [1, 2, 3, 2, 4]
+```
+A) [1, 3, 2, 4]
+B) [1, 2, 3, 4]
+C) [1, 2, 2, 4]
+D) Hata verir
+ANSWER: A

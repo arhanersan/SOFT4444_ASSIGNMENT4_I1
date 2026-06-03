@@ -1,0 +1,7 @@
+TERM: append metodu
+DEFINITION: Python'da listelere eleman eklemek için kullanılan bir metottur. Eklenen eleman listenin sonuna eklenir.
+
+TERM: append metodu kullanım örneği
+DEFINITION: my_list = [1, 2, 3]
+my_list.append(4)
+# my_list artık [1, 2, 3, 4] olur.

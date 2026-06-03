@@ -1,0 +1,28 @@
+TERM: Python 'remove()' Metodu - Tanım ve Amaç
+DEFINITION: Python'da bir listeden belirli bir değeri kaldırmak için kullanılan `remove()` metodu, listedeki ilk eşleşen öğeyi siler. Temel amacı, listeden belirli bir elemanı verimli bir şekilde çıkarmaktır. Eğer listede kaldırılmak istenen değerden birden fazla varsa, `remove()` metodu yalnızca ilk karşılaştığı değeri kaldırır.
+
+TERM: Python 'remove()' Metodu - Kullanım ve Örnek
+DEFINITION: `remove()` metodunun sözdizimi `liste.remove(eleman)` şeklindedir. Burada `eleman`, listeden kaldırılacak olan değerdir.
+
+Aşağıda `remove()` metodunun nasıl kullanıldığına dair bir örnek bulunmaktadır:
+
+```python
+# Bir liste oluşturalım
+meyveler = ['elma', 'muz', 'kiraz', 'muz', 'portakal']
+
+# Listeden 'muz' öğesini kaldıralım
+# Dikkat: Sadece ilk 'muz' kaldırılacaktır.
+print(f"Kaldırmadan önceki liste: {meyveler}")
+meyveler.remove('muz')
+
+# Metot çalıştıktan sonra listenin son halini yazdıralım
+print(f"Kaldırdıktan sonraki liste: {meyveler}")
+```
+
+Bu kod çalıştırıldığında çıktı şu şekilde olacaktır:
+
+```
+Kaldırmadan önceki liste: ['elma', 'muz', 'kiraz', 'muz', 'portakal']
+Kaldırdıktan sonraki liste: ['elma', 'kiraz', 'muz', 'portakal']
+```
+Görüldüğü gibi, listedeki ilk 'muz' öğesi başarıyla kaldırılmıştır.

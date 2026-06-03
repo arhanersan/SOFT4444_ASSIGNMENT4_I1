@@ -1,0 +1,7 @@
+TERM: Değişkenler ve Veri Tipleri
+DEFINITION: Java'da değişkenler, veri saklamak için kullanılan isimlendirilmiş bellek alanlarıdır. Her değişkenin bir veri tipi olmalıdır. Temel veri tipleri ilkel (int, double, boolean, char) ve referans (String, sınıflar, diziler) tiplerdir.
+Örnek: `int sayi = 10;`
+
+TERM: Operatörler
+DEFINITION: Java'da operatörler, değişkenler ve değerler üzerinde işlem yapmak için kullanılır. Başlıca operatör türleri aritmetik (+, -, *, /, %), karşılaştırma (==, !=, >, <, >=, <=), mantıksal (&&, ||, !) ve atama (=, +=, -=) operatörleridir.
+Örnek: `int toplam = 5 + 3;`

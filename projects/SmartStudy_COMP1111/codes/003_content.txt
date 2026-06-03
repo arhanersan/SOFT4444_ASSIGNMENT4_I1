@@ -1,0 +1,5 @@
+TERM: if ifadesi
+DEFINITION: Java'da belirli bir koşul doğru olduğunda bir kod bloğunu çalıştırmak için kullanılan kontrol akış ifadesi.
+
+TERM: else if, else ve switch ifadeleri
+DEFINITION: 'else if' ve 'else', 'if' ifadesiyle birlikte kullanılır; 'if' koşulu yanlış olduğunda alternatif koşulları kontrol etmek ('else if') veya tüm koşullar yanlışsa varsayılan bir kod bloğunu çalıştırmak ('else') için kullanılır. 'switch' ifadesi ise, bir değişkenin birden çok olası değerini kontrol ederek farklı kod bloklarını çalıştırmak için kullanılır ve genellikle çok sayıda 'else if' ifadesinin yerine geçer.

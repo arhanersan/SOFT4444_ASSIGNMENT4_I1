@@ -1,0 +1,29 @@
+## Project Overview
+Öğrenci, Python'da listelerle ilgili temel metotları öğrenmek için ders materyali (bilgi kartları ve çoktan seçmeli sorular) oluşturulmasını istemektedir.
+
+## Objectives
+1.  Beginner seviyesindeki öğrencilere Python'daki `append`, `extend`, `insert`, `remove`, `pop` list metotlarını tanıtmak.
+2.  Her konu için 2 adet bilgi kartı (flashcard) oluşturmak.
+3.  Her konu için 2 adet 4 şıklı çoktan seçmeli soru oluşturmak.
+4.  Bilgi kartlarını `flashcards.txt` dosyasına kaydetmek.
+5.  Çoktan seçmeli soruları `quiz.txt` dosyasına kaydetmek.
+6.  Materyalin sadece eğitim içeriği olmasını sağlamak, kod içermemek.
+
+## Technical Requirements
+*   **Output Format**: Plain text files (`flashcards.txt` and `quiz.txt`).
+*   **Content**: Educational text, no code examples.
+*   **Language**: Turkish.
+
+## Assumptions
+*   Öğrenciler Python'ın temel veri tiplerine (string, integer, float) aşinadır.
+*   Öğrenciler temel programlama kavramlarını (değişkenler, atama) anlamaktadır.
+*   "Beginner" seviyesi, lise düzeyindeki öğrencilerin anlayabileceği bir seviyede olacaktır.
+
+## Constraints
+*   Yalnızca `append`, `extend`, `insert`, `remove`, `pop` metotları kapsanacaktır.
+*   Her konu için 2 bilgi kartı ve 2 adet çoktan seçmeli soru üretilecektir.
+*   Çoktan seçmeli sorular 4 şıklı olacaktır.
+*   Üretilen materyalde kod örneği bulunmayacaktır.
+
+## Similar Past Projects
+*   **[PROJECT_001: Calculator System]**: Bu proje, Python kullanarak bir hesap makinesi uygulaması geliştirme ile ilgilidir. Doğrudan benzer olmasa da, komut satırı arayüzü (CLI) ve kullanıcı girdisi doğrulama gibi kavramlar, ders materyali oluştururken kullanıcı girdisinin nasıl ele alınabileceği konusunda dolaylı bir fikir verebilir. Ancak bu proje daha çok uygulama geliştirmeye odaklıdır, eğitim materyali oluşturma süreci farklıdır. Bu proje, Python'ın standart kütüphanelerinin (örneğin JSON) kullanılmasını ve modüler yapı kurmayı vurgulamıştır, bu da eğitim materyalinin yapısı için bir örnek teşkil edebilir (ancak burada dosya formatı farklı).

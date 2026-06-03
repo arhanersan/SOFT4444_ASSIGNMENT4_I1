@@ -1,0 +1,5 @@
+TERM: Özyineleme
+DEFINITION: Bir fonksiyonun kendi kendini çağırdığı bir programlama tekniğidir. Karmaşık sorunları daha küçük, yönetilebilir alt problemlere ayırmak için kullanılır. Her özyinelemeli çağrı, bir çözüm yoluna daha yakın bir adım atmalıdır.
+
+TERM: Özyinelemenin Çalışma Prensibi
+DEFINITION: Özyinelemeli bir fonksiyon, genellikle bir veya daha fazla temel (base) durum ve bir veya daha fazla özyinelemeli adım içerir. Temel durum, fonksiyonun kendi kendini çağırmayı durdurduğu koşuldur. Özyinelemeli adımlar ise fonksiyonun problemi daha küçük parçalara bölerek kendi kendini çağırdığı adımlardır. Bu süreç, temel duruma ulaşılana kadar devam eder ve ardından sonuçlar birleştirilerek nihai çözüm elde edilir.

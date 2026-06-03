@@ -1,0 +1,22 @@
+## Project Overview
+Öğrenci, Python'da liste metotları üzerine çalışmak istemektedir. Özellikle `append`, `extend`, `insert`, `remove` ve `pop` metotlarına odaklanılacaktır. Çalışma materyali, her konu için 2 bilgi kartı ve 2 çoktan seçmeli soru içerecektir.
+
+## Objectives
+- Python'daki `append`, `extend`, `insert`, `remove` ve `pop` list metotlarını açıklamak.
+- Öğrencilerin bu metotların işlevlerini ve kullanımlarını anlamalarına yardımcı olmak.
+- Bilgi kartları ve çoktan seçmeli sorular aracılığıyla öğrenmeyi pekiştirmek.
+
+## Technical Requirements
+- Çıktı Formatı: `flashcards.txt` dosyasına bilgi kartları, `quiz.txt` dosyasına çoktan seçmeli sorular kaydedilecektir.
+- İçerik: Kod örnekleri olmadan, yalnızca düz metin formatında eğitim içeriği.
+
+## Assumptions
+- Hedef kitle, Python programlama diline yeni başlayanlardır.
+- Öğrenciler, temel Python veri tipleri (listeler dahil) hakkında temel bilgiye sahiptir.
+
+## Constraints
+- Her konu için tam olarak 2 bilgi kartı ve 2 çoktan seçmeli soru üretilecektir.
+- Kod örnekleri dahil edilmeyecektir.
+
+## Similar Past Projects
+- **CALC-2023-001: Calculator System**: Bu proje, Python'da komut satırı arayüzü ve veri depolama gibi temel programlama konseptlerini ele almıştır. Bu projeden, kullanıcı girdisini doğrulama ve işlevselliği modüllere ayırma gibi dersler çıkarılabilir. Ancak, bu proje doğrudan eğitim materyali üretimiyle ilgili değildir. Bu proje, Python'da temel yapıların nasıl oluşturulacağına dair bir örnek teşkil eder.

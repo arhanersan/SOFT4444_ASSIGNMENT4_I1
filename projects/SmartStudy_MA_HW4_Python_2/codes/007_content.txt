@@ -1,0 +1,5 @@
+TERM: remove() metodu
+DEFINITION: Bir listenin içinden belirtilen değeri içeren ilk öğeyi siler. Eğer değer listede yoksa ValueError hatası verir.
+
+TERM: remove() metodu kullanımı
+DEFINITION: remove() metodu, silinecek öğenin değerini argüman olarak alır. Örneğin: `liste.remove(değer)`.

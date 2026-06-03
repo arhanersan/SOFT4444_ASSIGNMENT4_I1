@@ -1,0 +1,5 @@
+TERM: Tek Boyutlu Diziler
+DEFINITION: Java'da tek boyutlu diziler, aynı türden birden çok öğeyi depolamak için kullanılan bir veri yapısıdır. Tanımlama `veriTipi[] diziAdi;` veya `veriTipi diziAdi[];` şeklinde yapılır. Başlatma ise `diziAdi = new veriTipi[boyut];` ile gerçekleştirilir. Elemanlara erişim, dizinin adını ve elemanın indeksini köşeli parantezler içinde belirterek yapılır: `diziAdi[indeks]`. İndeksler 0'dan başlar.
+
+TERM: Çok Boyutlu Diziler
+DEFINITION: Java'da çok boyutlu diziler, iç içe diziler olarak düşünülebilir. En yaygın kullanılanı iki boyutlu dizilerdir (matrisler). İki boyutlu bir dizi `veriTipi[][] diziAdi;` şeklinde tanımlanır. Başlatma `diziAdi = new veriTipi[satirSayisi][sutunSayisi];` şeklinde yapılır. Elemanlara erişim için iki indeks kullanılır: `diziAdi[satirIndeksi][sutunIndeksi]`. İndeksler 0'dan başlar.

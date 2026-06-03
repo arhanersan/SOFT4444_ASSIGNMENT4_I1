@@ -1,0 +1,45 @@
+{
+  "project_name": "SmartStudy_MA_HW4_Python",
+  "latency": {
+    "total_seconds": 119.49,
+    "minutes": 1.99
+  },
+  "coverage": {
+    "percentage": 0.0,
+    "produced_items": 10,
+    "requested_items": 0
+  },
+  "api_usage": {
+    "total_calls": 59,
+    "prompt_tokens": 84771,
+    "completion_tokens": 7935,
+    "total_tokens": 92706,
+    "estimated_cost_usd": 0.1854
+  },
+  "errors_and_retries": {
+    "retry_attempts": 0,
+    "error_rate_percent": 0.0,
+    "api_errors": 0
+  },
+  "quality_checks": {
+    "rejection_count": 0,
+    "revision_cycles": 0
+  },
+  "user_interactions": {
+    "interventions": 1
+  },
+  "tasks": {
+    "total_processed": 10,
+    "passed": 10,
+    "blocked": 0,
+    "pass_rate_percent": 100.0
+  },
+  "agent_calls": {
+    "orchestrator": 0,
+    "topic_agent": 0,
+    "content_planner": 0,
+    "content_generator": 0,
+    "quality_checker": 0
+  },
+  "error_details": []
+}

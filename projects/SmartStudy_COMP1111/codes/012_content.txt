@@ -1,0 +1,22 @@
+QUESTION: Aşağıdaki Java kod parçacığında, `calculateFactorial(5)` çağrıldığında ne olur?
+```java
+public static int calculateFactorial(int n) {
+    if (n == 0) {
+        return 1;
+    } else {
+        return n * calculateFactorial(n - 1);
+    }
+}
+```
+A) Fonksiyon sonsuz bir döngüye girer.
+B) 120 değerini döndürür.
+C) 0 değerini döndürür.
+D) Bir StackOverflowError hatası oluşur.
+ANSWER: B
+
+QUESTION: Özyinelemeli bir fonksiyonun temel bileşenleri nelerdir?
+A) Taban durumu ve yinelemeli adım
+B) Döngü koşulu ve yinelemeli çağrı
+C) Geri dönüş değeri ve parametre kontrolü
+D) Hata işleme ve kaynak yönetimi
+ANSWER: A

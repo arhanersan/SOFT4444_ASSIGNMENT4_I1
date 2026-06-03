@@ -1,0 +1,13 @@
+QUESTION: Python'da bir listenin son elemanını silmek ve bu elemanı döndürmek için hangi metot kullanılır?
+ A) remove()
+ B) pop()
+ C) del
+ D) clear()
+ANSWER: B
+
+QUESTION: `my_list = [10, 20, 30, 40, 50]` listesinde `my_list.pop(2)` komutu çalıştırıldığında listenin durumu ne olur ve hangi değer döner?
+ A) Liste `[10, 20, 40, 50]` olur ve `30` değeri döner.
+ B) Liste `[10, 20, 30, 40]` olur ve `50` değeri döner.
+ C) Liste `[10, 20, 30, 40, 50]` olur ve hata verir.
+ D) Liste `[10, 20, 40, 50]` olur ve `20` değeri döner.
+ANSWER: A

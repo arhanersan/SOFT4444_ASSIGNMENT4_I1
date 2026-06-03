@@ -1,0 +1,5 @@
+TERM: pop() metodu (varsayılan)
+DEFINITION: Bir listeden son öğeyi kaldırır ve kaldırılan bu öğeyi döndürür. Eğer liste boşsa hata verir.
+
+TERM: pop(index) metodu
+DEFINITION: Belirtilen `index` konumundaki öğeyi listeden kaldırır ve kaldırılan bu öğeyi döndürür. Eğer `index` listede yoksa hata verir.

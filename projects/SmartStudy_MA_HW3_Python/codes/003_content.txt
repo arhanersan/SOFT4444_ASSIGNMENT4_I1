@@ -1,0 +1,5 @@
+TERM: extend metodu (liste)
+DEFINITION: Bir listenin sonuna başka bir listedeki tüm öğeleri eklemek için kullanılır. Orijinal listeyi değiştirir.
+
+TERM: extend metodu kullanımı
+DEFINITION: `liste1.extend(liste2)` şeklinde kullanılır. `liste2`'deki tüm elemanlar `liste1`'in sonuna eklenir.

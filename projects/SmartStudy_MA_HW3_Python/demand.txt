@@ -1,0 +1,26 @@
+## Proje Özeti
+Bu proje, Python'daki listelerin temel metotları üzerine başlangıç seviyesindeki öğrencilere yönelik ders materyalleri oluşturmayı amaçlamaktadır. Odaklanılan konular append, extend, insert, remove ve pop metotlarıdır.
+
+## Hedefler
+1.  Öğrencilerin Python listelerindeki `append`, `extend`, `insert`, `remove` ve `pop` metotlarının işlevlerini anlamalarını sağlamak.
+2.  Her bir metot için anlaşılır örnekler sunarak kullanımını pekiştirmek.
+3.  Bilgi kartları ve çoktan seçmeli sorular aracılığıyla öğrenmeyi desteklemek.
+4.  Üretilen materyalleri belirtilen dosyalara (`flashcards.txt` ve `quiz.txt`) kaydetmek.
+
+## Teknik Gereksinimler
+*   **Çıktı Formatı:** Düz metin dosyaları (`flashcards.txt` ve `quiz.txt`). Kod içermeyen, yalnızca eğitici metinler.
+*   **İçerik Miktarı:** Her konu için 2 bilgi kartı ve 2 çoktan seçmeli soru.
+*   **Konular:** `append`, `extend`, `insert`, `remove`, `pop`.
+*   **Hedef Kitle:** Hiç programlama deneyimi olmayan başlangıç seviyesi öğrenciler.
+
+## Varsayımlar
+*   Öğrencilerin temel Python listelerinin ne olduğunu bildiği varsayılmaktadır.
+*   Çıktı dosyalarının (`flashcards.txt` ve `quiz.txt`) belirtilen isimlerle oluşturulabileceği varsayılmaktadır.
+
+## Kısıtlamalar
+*   Üretilen materyallerde Python kodu örnekleri yer almayacaktır.
+*   Yalnızca belirtilen 5 konu başlığına odaklanılacaktır.
+*   Her konu için belirlenen sayıda (2 bilgi kartı, 2 soru) materyal üretilecektir.
+
+## Benzer Geçmiş Projeler
+*   **CALC-2023-001: Hesap Makinesi Sistemi:** Bu proje, Python'da temel işlevsellik (hesap makinesi) geliştirme ve bunu kullanıcıya sunma konusunda deneyim sağlamıştır. Ders materyali üretiminde, özellikle kullanıcıların anlayabileceği basit ve net açıklamalar yapma prensibi buradan alınabilir. Dosya yapısı ve çıktı formatı konusunda da bu proje yol gösterici olabilir.

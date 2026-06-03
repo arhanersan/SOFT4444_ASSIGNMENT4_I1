@@ -1,0 +1,8 @@
+TERIM: append Metodu
+TANIM: Python'da bir listenin sonuna tek bir öğe eklemek için kullanılır. Listenin kendisini değiştirir.
+
+TERIM: append Metodu Kod Örneği
+TANIM:
+my_list = [1, 2, 3]
+my_list.append(4)
+# my_list şimdi [1, 2, 3, 4] olur.

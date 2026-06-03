@@ -1,0 +1,56 @@
+{
+  "project_name": "SmartStudy_MA_HW4_Python_2",
+  "latency": {
+    "total_seconds": 147.43,
+    "minutes": 2.46
+  },
+  "coverage": {
+    "percentage": 0.0,
+    "produced_items": 10,
+    "requested_items": 0
+  },
+  "api_usage": {
+    "total_calls": 65,
+    "prompt_tokens": 101822,
+    "completion_tokens": 9964,
+    "total_tokens": 111786,
+    "estimated_cost_usd": 0.2236
+  },
+  "errors_and_retries": {
+    "retry_attempts": 2,
+    "error_rate_percent": 3.08,
+    "api_errors": 2
+  },
+  "quality_checks": {
+    "rejection_count": 1,
+    "revision_cycles": 1
+  },
+  "user_interactions": {
+    "interventions": 1
+  },
+  "tasks": {
+    "total_processed": 10,
+    "passed": 10,
+    "blocked": 0,
+    "pass_rate_percent": 100.0
+  },
+  "agent_calls": {
+    "orchestrator": 0,
+    "topic_agent": 0,
+    "content_planner": 0,
+    "content_generator": 0,
+    "quality_checker": 0
+  },
+  "error_details": [
+    {
+      "agent": "Orchestrator",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780061975.2627923
+    },
+    {
+      "agent": "Content Planner",
+      "message": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "timestamp": 1780062022.8542755
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+TERM: extend() Metodu (Temel Tanım)
+DEFINITION: Python'da bir listenin sonuna başka bir iterable (örneğin başka bir liste, demet, string vb.) içindeki tüm öğeleri eklemek için kullanılan metottur. Orijinal listeyi doğrudan değiştirir ve geriye bir değer döndürmez (None döndürür).
+
+Kullanım:
+liste1.extend(iterable)
+
+Örnek:
+my_list = [1, 2, 3]
+my_list.extend([4, 5, 6])
+print(my_list)  # Çıktı: [1, 2, 3, 4, 5, 6]
+
+TERM: extend() Metodu (Farklı Veri Tipleriyle Kullanım)
+DEFINITION: 'extend()' metodu, listelere eklenen iterable'ın türüne göre farklı şekillerde davranabilir. Bir liste eklediğinizde, listenin tüm elemanları eklenir. Bir demet veya string eklendiğinde ise, demetin veya string'in her bir elemanı (karakteri) ayrı ayrı eklenir.
+
+Kullanım:
+liste.extend(iterable)
+
+Örnekler:
+# Liste ile kullan
+list1 = ['a', 'b']
+list1.extend(['c', 'd'])
+print(list1)  # Çıktı: ['a', 'b', 'c', 'd']
+
+# Demet ile kullan
+list2 = [1, 2]
+list2.extend((3, 4))
+print(list2)  # Çıktı: [1, 2, 3, 4]
+
+# String ile kullan
+list3 = ['x', 'y']
+list3.extend('z')
+print(list3)  # Çıktı: ['x', 'y', 'z']

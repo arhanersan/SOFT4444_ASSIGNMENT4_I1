@@ -1,0 +1,5 @@
+TERM: for Döngüsü
+DEFINITION: Belirli sayıda tekrar yapılması gereken durumlarda kullanılır. Döngü değişkeninin başlatılması, bitiş koşulu ve her tekrarda yapılacak artış/azalış miktarı döngü tanımının başında tek bir satırda belirtilir.
+
+TERM: while ve do-while Döngüleri
+DEFINITION: Her iki döngü de belirli bir koşul doğru olduğu sürece tekrar eder. Ancak 'while' döngüsü koşulu döngüye girmeden önce kontrol ederken, 'do-while' döngüsü kod bloğunu en az bir kez çalıştırdıktan sonra koşulu kontrol eder.

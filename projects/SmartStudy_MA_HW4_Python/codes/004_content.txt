@@ -1,0 +1,18 @@
+QUESTION: Python'da bir listeye başka bir listenin tüm elemanlarını eklemek için hangi metot kullanılır?
+A) append
+B) insert
+C) extend
+D) add
+ANSWER: C
+
+QUESTION: Aşağıdaki kod bloğunda `liste2`'nin son değeri ne olur?
+```python
+liste1 = [1, 2, 3]
+liste2 = ['a', 'b']
+liste1.extend(liste2)
+```
+A) [1, 2, 3, ['a', 'b']]
+B) [1, 2, 3, 'a', 'b']
+C) ['a', 'b', 1, 2, 3]
+D) [1, 2, 3]
+ANSWER: B
